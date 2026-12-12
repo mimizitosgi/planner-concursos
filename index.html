@@ -1,0 +1,2268 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Planner de Concursos · 2027 V8 (Rosa Pastel & Modo Escuro)</title>
+<meta name="description" content="Planner offline completo em tons de rosa pastel e modo escuro (preto e cinza pastel) para tablet, celular e notebook: tempo líquido, cronômetro e lançamento manual, edital verticalizado Analista e Técnico, revisões espaçadas 24h/7d/15d/30d, caderno de erros, simulados e redação à parte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=Nunito:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#fcf5f8;
+  --side:#f7dce8;
+  --side-border:#ecc3d5;
+  --right:#faeaf1;
+  --card:#ffffff;
+  --card-ok:#fcf9fa;
+  --card-soft:#f8e8ef;
+  --card-tint:#fdf2f6;
+  --topbar-bg:rgba(252,245,248,.92);
+  --glass-bg:rgba(255,255,255,.82);
+  --sum-bg:rgba(255,255,255,.92);
+  --nav-hover:rgba(255,255,255,.62);
+  --badge-bg:rgba(255,255,255,.80);
+  --foot-bg:rgba(255,255,255,.58);
+  --backdrop-bg:rgba(63,22,40,.40);
+  --line:#edd0dc;
+  --ink:#3f1628;
+  --mut:#8c586e;
+  --p1:#fdeef4;
+  --p2:#f9d8e6;
+  --p3:#f2b6cf;
+  --p4:#e27da6;
+  --p5:#d6457a;
+  --p6:#b83264;
+  --on-p5:#ffffff;
+  --an:#9b3d82;
+  --an-bg:#f5e6f2;
+  --an-bd:#dfc0d9;
+  --an-grad:#b768a2;
+  --tc:#c94a72;
+  --tc-bg:#fde8ef;
+  --tc-bd:#f3bfd0;
+  --tc-grad:#ea7b9f;
+  --ok-bg:#eaf7f0;
+  --ok-ink:#1f6e46;
+  --ok-bd:#bfe3cf;
+  --warn-bg:#fff4e8;
+  --warn-ink:#9a4c13;
+  --warn-bd:#f5cfa8;
+  --bad-bg:#fde8ee;
+  --bad-box:#fff4f6;
+  --bad-ink:#b4234e;
+  --bad-bd:#f5b7c8;
+  --rev-bg:#f3e5f5;
+  --rev-ink:#7b2c7d;
+  --rev-chip:#8e3b88;
+  --red-bg:#fff0e6;
+  --red-ink:#b84c27;
+  --c15-bg:#e8f1fb;
+  --c15-ink:#2b5d9e;
+  --today-bar:#e68a3e;
+  --flip:#cf769b;
+  --flip-dark:#bd6288;
+  --flip-ink:#ffffff;
+  --flip-line:rgba(255,255,255,.35);
+  --flip-shadow:0 10px 22px rgba(184,50,100,.20);
+  --shadow:0 8px 24px rgba(155,48,92,.06);
+  --shadow-sm:0 3px 10px rgba(155,48,92,.06);
+  --shadow-active:0 4px 14px rgba(155,48,92,.11);
+  --shadow-btn:0 4px 12px rgba(214,69,122,.24);
+  --focus-ring:rgba(214,69,122,.14);
+}
+[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#060608;
+  --side:#0b0b0e;
+  --side-border:#59263d;
+  --right:#0b0b0e;
+  --card:#0f0f13;
+  --card-ok:#09090c;
+  --card-soft:#170e13;
+  --card-tint:#140c11;
+  --topbar-bg:rgba(6,6,8,.92);
+  --glass-bg:rgba(15,15,19,.88);
+  --sum-bg:rgba(15,15,19,.94);
+  --nav-hover:rgba(226,125,166,.12);
+  --badge-bg:rgba(226,125,166,.16);
+  --foot-bg:rgba(226,125,166,.08);
+  --backdrop-bg:rgba(0,0,0,.74);
+  --line:#4a2033;
+  --ink:#fff0f6;
+  --mut:#cc8fa8;
+  --p1:#26121b;
+  --p2:#3b1a29;
+  --p3:#8c3b5e;
+  --p4:#e27da6;
+  --p5:#d6457a;
+  --p6:#e86396;
+  --on-p5:#ffffff;
+  --an:#d68ac3;
+  --an-bg:#241422;
+  --an-bd:#592d53;
+  --an-grad:#b768a2;
+  --tc:#f07aa2;
+  --tc-bg:#29131c;
+  --tc-bd:#662941;
+  --tc-grad:#ea7b9f;
+  --ok-bg:#11221a;
+  --ok-ink:#8fd9b0;
+  --ok-bd:#244736;
+  --warn-bg:#241b12;
+  --warn-ink:#ebb982;
+  --warn-bd:#4d3822;
+  --bad-bg:#2b121b;
+  --bad-box:#240f17;
+  --bad-ink:#f285a6;
+  --bad-bd:#5e2437;
+  --rev-bg:#221426;
+  --rev-ink:#d499db;
+  --rev-chip:#a84ea3;
+  --red-bg:#261812;
+  --red-ink:#eb9c7c;
+  --c15-bg:#131d29;
+  --c15-ink:#9ec2e6;
+  --today-bar:#e68a3e;
+  --flip:#cf769b;
+  --flip-dark:#bd6288;
+  --flip-ink:#ffffff;
+  --flip-line:rgba(255,255,255,.35);
+  --flip-shadow:0 10px 24px rgba(214,69,122,.28);
+  --shadow:0 8px 24px rgba(0,0,0,.55);
+  --shadow-sm:0 3px 10px rgba(0,0,0,.45);
+  --shadow-active:0 4px 14px rgba(214,69,122,.22);
+  --shadow-btn:0 4px 14px rgba(214,69,122,.35);
+  --focus-ring:rgba(226,125,166,.24);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;min-height:100vh;background:var(--bg);color:var(--ink);font:600 14.5px/1.45 'Nunito',system-ui,-apple-system,sans-serif;transition:background-color .2s ease,color .2s ease}
+h1,h2,.brand-title{font-family:'Comfortaa','Plus Jakarta Sans','Nunito',sans-serif}
+h3,h4,.num,.big,.flip-digit{font-family:'Plus Jakarta Sans','Nunito',sans-serif}
+h1{font-size:25px;font-weight:700;margin:0;letter-spacing:-.02em}
+h2{font-size:23px;font-weight:700;margin:0;letter-spacing:-.02em}
+h3{font-size:15.5px;font-weight:800;margin:0;letter-spacing:-.01em}
+.tabnum{font-variant-numeric:tabular-nums}
+code{background:var(--p1);border:1px solid var(--line);color:var(--p6);padding:1px 6px;border-radius:7px;font-size:12px}
+
+/* Scrollbar suave */
+::-webkit-scrollbar{width:7px;height:7px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--p3);border-radius:99px}
+::-webkit-scrollbar-thumb:hover{background:var(--p4)}
+
+/* Shell Principal — Barra lateral SEMPRE ABERTA em Tablet e Notebook */
+.shell{display:grid;grid-template-columns:274px minmax(0,1fr);min-height:100vh}
+.side{background:var(--side);border-right:1px solid var(--side-border);padding:16px 13px 18px;position:sticky;top:0;height:100vh;overflow-y:auto;display:flex;flex-direction:column;gap:4px;z-index:45}
+.side-top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:2px 6px 6px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand-mark{width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg,var(--p5),var(--p4));color:var(--on-p5);display:grid;place-items:center;font-family:'Comfortaa',sans-serif;font-weight:700;font-size:17px;box-shadow:var(--shadow-btn);flex:none}
+.brand-title{font-size:18.5px;font-weight:700;color:var(--ink);line-height:1.1}
+.brand-sub{font-size:11px;font-weight:700;color:var(--mut)}
+.side-close{display:none;width:32px;height:32px;border-radius:99px;border:1px solid var(--side-border);background:var(--glass-bg);color:var(--ink);place-items:center;padding:0;font-size:15px;font-weight:800}
+
+/* Painel de Resumo na Barra Lateral */
+.side-summary{background:var(--sum-bg);border:1px solid var(--side-border);border-radius:17px;padding:11px;box-shadow:var(--shadow-sm);margin-bottom:2px}
+.side-sum-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:7px}
+.side-sum-head span{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--p6)}
+.side-sum-head small{font-size:11px;font-weight:800;color:var(--mut)}
+.side-kpis{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.skpi{background:var(--p1);border:1px solid var(--line);border-radius:12px;padding:6px 8px;cursor:pointer;transition:all .15s ease;text-align:left}
+.skpi:hover{border-color:var(--p4);background:var(--card);transform:translateY(-1px)}
+.skpi .sk-lbl{font-size:10px;font-weight:800;color:var(--mut);display:flex;align-items:center;justify-content:space-between}
+.skpi .sk-val{font-family:'Plus Jakarta Sans','Nunito',sans-serif;font-size:13.5px;font-weight:800;color:var(--ink);line-height:1.2;margin-top:2px;font-variant-numeric:tabular-nums}
+.skpi .sk-sub{font-size:10px;font-weight:700;color:var(--p6);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.side-cargos{margin-top:8px;padding-top:7px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px;cursor:pointer}
+.sc-row{display:flex;flex-direction:column;gap:2px}
+.sc-top{display:flex;justify-content:space-between;align-items:center;font-size:10.5px;font-weight:800}
+
+.nav-sec{font-size:9.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:6px 10px 2px}
+.nav-btn{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;background:transparent;border:0;color:var(--ink);padding:7px 10px;border-radius:12px;font:700 12.5px 'Nunito',sans-serif;margin-bottom:1px;cursor:pointer;transition:all .16s ease}
+.nav-btn-l{display:flex;align-items:center;gap:8px;min-width:0}
+.nav-btn-l span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav-btn svg{width:16px;height:16px;flex:none;opacity:.78}
+.nav-btn:hover:not(.on){background:var(--nav-hover)}
+.nav-btn.on{background:var(--card);color:var(--ink);font-weight:800;box-shadow:var(--shadow-active)}
+.nav-btn.on svg{color:var(--p5);opacity:1}
+.nav-badge{font-size:10px;font-weight:800;padding:1.5px 7px;border-radius:99px;background:var(--badge-bg);color:var(--p6);font-variant-numeric:tabular-nums;flex:none}
+.nav-btn.on .nav-badge{background:var(--p1);color:var(--p6)}
+.nav-badge.live{background:var(--p5);color:var(--on-p5)}
+
+.side-foot{margin-top:auto;padding:8px 10px;background:var(--foot-bg);border:1px solid var(--side-border);border-radius:13px;font-size:10.5px;color:var(--mut)}
+.side-foot b{color:var(--ink);display:block;margin-bottom:1px;font-size:11.5px}
+
+.col{min-width:0;display:flex;flex-direction:column}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:11px 22px;background:var(--topbar-bg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+.crumb-wrap{display:flex;align-items:center;gap:9px;min-width:0}
+.menu-btn{display:none;height:36px;border-radius:999px;border:1px solid var(--p3);background:var(--card);color:var(--ink);align-items:center;gap:6px;padding:0 12px;cursor:pointer;box-shadow:var(--shadow-sm);font:800 12.5px 'Nunito',sans-serif}
+.menu-btn svg{width:17px;height:17px;color:var(--p5)}
+.crumb{font-size:13.5px;font-weight:700;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crumb b{color:var(--ink);font-weight:800}
+.acts{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 308px;gap:20px;padding:20px 22px 40px;align-items:start}
+main{min-width:0}
+
+/* Painel Direito (Calendário + Sequência do dia + Central de matérias) */
+.right{display:flex;flex-direction:column;gap:15px;position:sticky;top:72px;max-height:calc(100vh - 90px);overflow-y:auto;padding-right:2px}
+.rbox{background:var(--right);border:1px solid var(--line);border-radius:22px;padding:15px}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.cal-head b{font-size:14px;text-transform:capitalize;color:var(--ink)}
+.cal-nav{display:flex;gap:4px}
+.cal-nav button{width:28px;height:28px;padding:0;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;font-weight:800}
+.cal-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:3px;text-align:center;align-items:center}
+.cal-th{font-size:10px;font-weight:800;color:var(--mut);padding-bottom:4px}
+.cal-day{height:27px;border-radius:99px;border:0;background:transparent;color:var(--ink);font:700 12px 'Nunito',sans-serif;padding:0;cursor:pointer;position:relative;display:grid;place-items:center}
+.cal-day:hover:not(.off){background:var(--card)}
+.cal-day.off{opacity:.38;cursor:default}
+.cal-day.sel{background:var(--p5);color:var(--on-p5);font-weight:800;box-shadow:var(--shadow-btn)}
+.cal-day.has-done::after{content:"";position:absolute;bottom:3px;width:4px;height:4px;border-radius:50%;background:var(--p5)}
+.cal-day.sel.has-done::after{background:var(--on-p5)}
+.cal-wk{font-size:10px;font-weight:800;color:var(--mut);background:var(--foot-bg);border-radius:8px;padding:3px 0}
+
+.seq-item{display:grid;grid-template-columns:46px 1fr;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:12.5px}
+.seq-item:last-child{border-bottom:0;padding-bottom:0}
+.seq-time{font-weight:800;color:var(--mut);font-variant-numeric:tabular-nums;padding-top:1px}
+.seq-body b{display:block;font-size:12.5px;color:var(--ink);line-height:1.3}
+.seq-body span{display:block;color:var(--mut);font-size:11.5px;line-height:1.35;margin-top:2px}
+.seq-body small{display:inline-block;margin-top:3px;font-size:10.5px;font-weight:800;color:var(--p6)}
+
+.mat-list{max-height:290px;overflow-y:auto;padding-right:4px;margin-top:8px}
+.mat{padding:8px 0;border-bottom:1px solid var(--line)}
+.mat:last-child{border-bottom:0}
+.mat-top{display:flex;justify-content:space-between;gap:8px;font-size:12px;margin-bottom:5px}
+.mat-top b{font-weight:700;color:var(--ink)}
+
+/* Cards & Tipografia do Painel */
+.greet{margin-bottom:12px}
+.greet h1{font-size:26px;color:var(--ink)}
+.greet p{margin:4px 0 0;color:var(--mut);font-size:14px;font-weight:600}
+
+/* Radar Rápido no Topo de Meu Dia */
+.radar-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.radar-pill{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 13px;display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;transition:all .15s ease;box-shadow:var(--shadow-sm);text-align:left}
+.radar-pill:hover{border-color:var(--p4);transform:translateY(-1px);background:var(--card-tint)}
+.radar-pill.alert{background:var(--warn-bg);border-color:var(--warn-bd)}
+.radar-pill .rp-lbl{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}
+.radar-pill.alert .rp-lbl{color:var(--warn-ink)}
+.radar-pill .rp-val{font-size:13px;font-weight:800;color:var(--ink);margin-top:2px;line-height:1.25}
+.radar-pill .rp-arr{font-size:15px;font-weight:800;color:var(--p5);flex:none}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow)}
+.card.soft{background:var(--card-soft);box-shadow:none}
+.card + .card{margin-top:14px}
+
+.dash-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.k-title{font-size:14.5px;font-weight:800;color:var(--ink);margin-bottom:11px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.stat-row{display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap}
+.stat-box .big{font-size:25px;font-weight:800;line-height:1.05;color:var(--ink)}
+.stat-box .cap{font-size:10px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+
+/* Gráfico de barras verticais */
+.vchart-wrap{display:flex;align-items:flex-end;gap:14px;margin-top:12px}
+.vbars{display:flex;gap:9px;align-items:flex-end;height:74px;flex:1;max-width:200px}
+.vbar-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px;height:100%}
+.vbar-track{width:100%;max-width:15px;flex:1;background:var(--p2);border-radius:99px;position:relative;overflow:hidden;display:flex;align-items:flex-end}
+.vbar-fill{width:100%;background:linear-gradient(180deg,var(--p4),var(--p5));border-radius:99px;transition:height .3s ease}
+.vbar-lbl{font-size:11px;font-weight:800;color:var(--mut)}
+
+/* Gráfico de linha SVG */
+.lchart{margin-top:12px}
+.lchart svg{width:100%;height:74px;display:block;overflow:visible}
+
+/* Lista de Blocos de Hoje + Detalhes do Bloco */
+.split-sec{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin-top:16px;align-items:start}
+.blk-item{display:flex;align-items:center;gap:11px;padding:11px 13px;border-radius:16px;background:var(--card);border:1px solid var(--line);margin-bottom:8px;cursor:pointer;transition:all .16s ease}
+.blk-item:hover{border-color:var(--p4);transform:translateY(-1px)}
+.blk-item.active{background:var(--p1);border-color:var(--p5);box-shadow:var(--shadow-active)}
+.blk-item.ok{background:var(--card-ok)}
+.blk-item.ok .blk-main b{color:var(--mut)}
+.blk-item.apart{border-style:dashed;background:var(--card-tint)}
+.blk-chk{width:19px;height:19px;accent-color:var(--p5);cursor:pointer;flex:none}
+.blk-ico{width:34px;height:34px;border-radius:11px;background:var(--p2);color:var(--p6);display:grid;place-items:center;font-weight:800;font-size:12px;flex:none}
+.blk-ico.rev{background:var(--rev-bg);color:var(--rev-ink)}
+.blk-ico.red{background:var(--red-bg);color:var(--red-ink)}
+.blk-main{flex:1;min-width:0}
+.blk-main b{display:block;font-size:13.5px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.blk-main span{display:block;font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.blk-liq-row{display:flex;align-items:center;gap:6px;margin-top:4px;flex-wrap:wrap}
+.liq-pill{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px;background:var(--p1);color:var(--mut);border:1px solid var(--line);font-variant-numeric:tabular-nums}
+.liq-pill.has{background:var(--ok-bg);color:var(--ok-ink);border-color:var(--ok-bd)}
+.blk-end{text-align:right;flex:none}
+.blk-end .dur-txt{font-size:12px;font-weight:800;color:var(--mut);font-variant-numeric:tabular-nums}
+.blk-end .tag-sm{display:inline-block;font-size:10.5px;font-weight:800;color:var(--p6);background:var(--p2);padding:2px 8px;border-radius:99px;margin-top:2px}
+.blk-end .tag-sm.rev{background:var(--rev-bg);color:var(--rev-ink)}
+.blk-end .tag-sm.red{background:var(--red-bg);color:var(--red-ink)}
+
+.det-box{background:var(--card-soft);border:1px solid var(--line);border-radius:20px;padding:18px;position:sticky;top:76px}
+.det-badge{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:4px 11px;font-size:12px;font-weight:800;color:var(--p6)}
+.det-title{font-size:16.5px;font-weight:800;color:var(--ink);margin:10px 0 6px;line-height:1.35}
+.det-sub{font-size:13px;color:var(--mut);margin:0 0 12px}
+.det-liq-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 13px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.det-liq-card .val{font-family:'Plus Jakarta Sans','Nunito',sans-serif;font-size:18px;font-weight:800;color:var(--p5);font-variant-numeric:tabular-nums}
+.det-liq-card .val.ok{color:var(--ok-ink)}
+.ses-mini{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px;margin-bottom:12px;font-size:12px}
+.ses-mini-row{display:flex;justify-content:space-between;align-items:center;padding:4px 0;border-bottom:1px solid var(--p1)}
+.ses-mini-row:last-child{border-bottom:0}
+
+/* Badges de Cargo (Analista / Técnico / Ambos) */
+.cargo-pill{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:800;padding:3px 9px;border-radius:99px;border:1px solid transparent;cursor:pointer;user-select:none}
+.cargo-pill.ambos{background:var(--p2);color:var(--p6);border-color:var(--p3)}
+.cargo-pill.analista{background:var(--an-bg);color:var(--an);border-color:var(--an-bd)}
+.cargo-pill.tecnico{background:var(--tc-bg);color:var(--tc);border-color:var(--tc-bd)}
+
+/* Status Pills (Revisões & Editais) */
+.st-pill{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:800;padding:3px 9px;border-radius:99px;border:1px solid transparent}
+.st-pill.overdue{background:var(--bad-bg);color:var(--bad-ink);border-color:var(--bad-bd)}
+.st-pill.today{background:var(--warn-bg);color:var(--warn-ink);border-color:var(--warn-bd)}
+.st-pill.upcoming{background:var(--p1);color:var(--mut);border-color:var(--line)}
+.st-pill.done{background:var(--ok-bg);color:var(--ok-ink);border-color:var(--ok-bd)}
+
+/* Revisões Espaçadas (24h / 7d / 15d / 30d) */
+.rev-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:16px;background:var(--card);border:1px solid var(--line);margin-bottom:8px;flex-wrap:wrap}
+.rev-item.overdue{border-left:4px solid var(--p5)}
+.rev-item.today{border-left:4px solid var(--today-bar)}
+.rev-item.done{opacity:.76;background:var(--card-ok)}
+.rev-cyc{width:44px;height:44px;border-radius:13px;background:var(--p2);color:var(--p6);font-weight:800;font-size:13px;display:grid;place-items:center;flex:none}
+.rev-cyc.c7{background:var(--rev-bg);color:var(--rev-ink)}
+.rev-cyc.c15{background:var(--c15-bg);color:var(--c15-ink)}
+.rev-cyc.c30{background:var(--ok-bg);color:var(--ok-ink)}
+
+/* Caderno de Erros & Lei Seca */
+.err-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px;margin-bottom:10px;box-shadow:var(--shadow-sm)}
+.err-card.dom{opacity:.75;background:var(--card-ok)}
+.err-split{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.err-box-bad{background:var(--bad-box);border:1px solid var(--bad-bd);border-radius:13px;padding:10px 12px;font-size:13px}
+.err-box-good{background:var(--ok-bg);border:1px solid var(--ok-bd);border-radius:13px;padding:10px 12px;font-size:13px}
+.err-box-bad b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--bad-ink);margin-bottom:3px}
+.err-box-good b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--ok-ink);margin-bottom:3px}
+
+/* Radar de Concursos-Alvo */
+.target-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.target-card{background:var(--card-tint);border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.cd-badge{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:99px;font-size:11.5px;font-weight:800;background:var(--p5);color:var(--on-p5)}
+.cd-badge.soft{background:var(--card);color:var(--mut);border:1px solid var(--line)}
+
+/* Banco de Temas de Redação */
+.tema-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.tema-card{background:var(--card-tint);border:1px solid var(--line);border-radius:15px;padding:12px;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+
+/* Edital Verticalizado */
+.ed-disc{background:var(--card);border:1px solid var(--line);border-radius:18px;margin-bottom:12px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.ed-head{padding:14px 16px;background:var(--card-tint);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;cursor:pointer}
+.ed-head:hover{background:var(--p1)}
+.ed-title{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.ed-title b{font-size:15px;color:var(--ink)}
+.ed-meta{display:flex;align-items:center;gap:10px}
+.ed-body{padding:6px 14px 12px}
+.ed-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 6px;border-bottom:1px solid var(--p1)}
+.ed-row:last-child{border-bottom:0}
+.ed-row:hover{background:var(--card-tint);border-radius:10px}
+.ed-top-txt{font-size:13.5px;font-weight:700;color:var(--ink);line-height:1.35}
+.ed-top-txt.done-all{text-decoration:line-through;color:var(--mut)}
+.ed-checks{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.chk-chip{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-size:11.5px;font-weight:800;color:var(--mut);cursor:pointer;transition:all .14s}
+.chk-chip:hover{border-color:var(--p4);color:var(--ink)}
+.chk-chip.on{background:var(--p5);border-color:var(--p5);color:var(--on-p5)}
+.chk-chip.on.rev{background:var(--rev-chip);border-color:var(--rev-chip)}
+.chk-chip.on.qst{background:var(--tc);border-color:var(--tc)}
+
+/* Pills da Semana */
+.pills{display:flex;gap:7px;overflow-x:auto;padding:4px 0 6px}
+.pill{flex:none;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font:800 12.5px 'Nunito',sans-serif;color:var(--ink);cursor:pointer;transition:all .15s}
+.pill:hover{border-color:var(--p4)}
+.pill.on{background:var(--p5);border-color:var(--p5);color:var(--on-p5);box-shadow:var(--shadow-btn)}
+
+/* Botões, Inputs e Barras */
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.lbl{font-size:12.5px;color:var(--mut);font-weight:700}
+button{font:800 13.5px 'Nunito',sans-serif;border-radius:999px;padding:9px 16px;cursor:pointer;transition:all .15s ease;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+button.p{background:var(--p5);color:var(--on-p5);border:0;box-shadow:var(--shadow-btn)}
+button.p:hover{background:var(--p6);transform:translateY(-1px)}
+button.s{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+button.s:hover{border-color:var(--p4);background:var(--p1)}
+button.ghost{background:transparent;color:var(--p6);border:0;padding:6px 10px}
+button.ghost:hover{background:var(--p1)}
+input,select,textarea{font:700 13.5px 'Nunito',sans-serif;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 14px;background:var(--card);min-width:0;outline:none;transition:border-color .15s}
+textarea{border-radius:16px;padding:12px}
+input:focus,select:focus,textarea:focus{border-color:var(--p5);box-shadow:0 0 0 3px var(--focus-ring)}
+.bar{height:8px;background:var(--p2);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--p4),var(--p5));border-radius:99px;transition:width .3s ease}
+.bar.an i{background:linear-gradient(90deg,var(--an-grad),var(--an))}
+.bar.tc i{background:linear-gradient(90deg,var(--tc-grad),var(--tc))}
+
+/* Cronômetro Flip-Clock & Lançamento Manual */
+.cro-stage{text-align:center;padding:22px 18px}
+.flip-wrap{display:flex;align-items:center;justify-content:center;gap:clamp(6px,1.6vw,14px);margin:16px 0 12px;flex-wrap:nowrap}
+.flip-pair{display:flex;gap:clamp(4px,1vw,8px)}
+.flip-digit{width:clamp(44px,8vw,74px);height:clamp(64px,11vw,104px);border-radius:16px;background:linear-gradient(180deg,var(--flip) 0%,var(--flip) 49.2%,var(--flip-dark) 50.8%,var(--flip-dark) 100%);color:var(--flip-ink);font-size:clamp(32px,6vw,58px);font-weight:800;display:grid;place-items:center;position:relative;box-shadow:var(--flip-shadow);font-variant-numeric:tabular-nums;user-select:none}
+.flip-digit::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:var(--flip-line)}
+.flip-sep{display:flex;flex-direction:column;gap:10px;padding:0 2px}
+.flip-sep i{width:7px;height:7px;border-radius:50%;background:var(--p4);display:block}
+.toast-ok{margin:14px auto 0;max-width:620px;padding:11px 15px;border-radius:16px;background:var(--ok-bg);border:1px solid var(--ok-bd);color:var(--ok-ink);font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;text-align:left}
+.manual-box{margin-top:18px;padding:16px;border-radius:18px;background:var(--card-tint);border:1px dashed var(--p3);text-align:left}
+.sound-bar{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);text-align:left}
+.snd-btn{background:var(--p2);color:var(--ink);border:1px solid transparent;padding:8px 15px;font-size:13px}
+.snd-btn.on{background:var(--p5);color:var(--on-p5);box-shadow:var(--shadow-btn)}
+input[type="range"]{padding:0;accent-color:var(--p5);height:6px;background:var(--p2);border:0}
+
+/* Grid 4 KPIs & Tabelas */
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{color:var(--mut);font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+td{padding:10px 8px;border-bottom:1px solid var(--p1);text-align:left;vertical-align:middle}
+tr:hover td{background:var(--card-tint)}
+
+.backdrop{display:none;position:fixed;inset:0;background:var(--backdrop-bg);backdrop-filter:blur(2px);z-index:40}
+.backdrop.show{display:block}
+
+/* =========================================================
+   RESPONSIVIDADE OTIMIZADA PARA NOTEBOOK & TABLET
+   (Barra lateral SEMPRE ABERTA em Tablet e Notebook!)
+   ========================================================= */
+@media(max-width:1240px){
+  .shell{grid-template-columns:250px minmax(0,1fr)}
+  .workspace{grid-template-columns:1fr;padding:18px 18px 36px}
+  .right{position:static;max-height:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .right .rbox:last-child{grid-column:1 / -1}
+}
+@media(max-width:960px){
+  .shell{grid-template-columns:228px minmax(0,1fr)}
+  .side{padding:13px 10px 16px}
+  .brand-title{font-size:17px}
+  .brand-mark{width:33px;height:33px;font-size:15px}
+  .side-summary{padding:9px}
+  .skpi .sk-val{font-size:12.5px}
+  .split-sec{grid-template-columns:1fr}
+  .det-box{position:static}
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g2,.target-grid,.tema-grid,.err-split{grid-template-columns:1fr}
+  .radar-strip{grid-template-columns:1fr}
+  .topbar{padding:10px 16px}
+}
+@media(max-width:679px){
+  .shell{grid-template-columns:1fr}
+  .side{position:fixed;left:0;top:0;bottom:0;width:270px;transform:translateX(-105%);box-shadow:14px 0 36px var(--backdrop-bg)}
+  .side.open{transform:translateX(0)}
+  .side-close{display:grid}
+  .menu-btn{display:inline-flex}
+  .dash-grid{grid-template-columns:1fr}
+}
+
+.live-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:var(--p1);border:1px solid var(--p4);color:var(--p6);font:800 12.5px 'Plus Jakarta Sans','Nunito',sans-serif;font-variant-numeric:tabular-nums;cursor:pointer;animation:pulseSoft 2s infinite}
+.live-pill .dot{width:8px;height:8px;border-radius:50%;background:var(--p5)}
+@keyframes pulseSoft{0%,100%{box-shadow:0 0 0 0 var(--focus-ring)}50%{box-shadow:0 0 0 5px transparent}}
+.theme-btn{padding:7px 13px;font-size:12.5px;gap:6px}
+.theme-btn svg{width:15px;height:15px;flex:none}
+.side-theme{width:32px;height:32px;border-radius:99px;border:1px solid var(--side-border);background:var(--glass-bg);color:var(--ink);display:grid;place-items:center;padding:0;flex:none}
+.side-theme svg{width:15px;height:15px}
+</style>
+<script>
+(function(){
+  try{
+    var t=localStorage.getItem('planner-2027-theme');
+    if(t==='dark')document.documentElement.setAttribute('data-theme','dark');
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+<div class="backdrop" id="backdrop" onclick="toggleMenu(false)"></div>
+<div class="shell">
+  <aside class="side" id="side"></aside>
+  <div class="col">
+    <header class="topbar" id="top"></header>
+    <div class="workspace">
+      <main id="app"></main>
+      <aside class="right" id="right"></aside>
+    </div>
+  </div>
+</div>
+
+<script>
+const DATA={"DN":["Direito Administrativo","Direito Constitucional","Administração Geral e Pública","AFO e Orçamento Público","Arquivologia","Língua Portuguesa","Raciocínio Lógico e Estatística","Módulo Condicional (Edital)","Noções de Informática","Acessibilidade e Inclusão","Ética e Integridade Pública","LGPD (Lei 13.709/2018)","Gestão de Pessoas","LGPD","LAI (Lei 12.527/2011)","Direitos Humanos","LAI","Licitações e Contratos","Governança e Gestão de Riscos","Controle Externo e Auditoria","Módulo Condicional Jurídico","Políticas Públicas","Administração de Materiais"],"BN":["FCC","FGV","Cebraspe","Instituto AOCP","FCC / FGV","Cebraspe / AOCP","FCC / Cebraspe","FGV / AOCP"],"TOP":[[0,"Estado, Governo, Administração Pública e Princípios"],[1,"Princípios Fundamentais (Arts. 1º a 4º da CF/88)"],[2,"Evolução da Administração Pública no Brasil (Patrimonial, Burocrática, Gerencial)"],[3,"Orçamento Público: conceitos, princípios e ciclo orçamentário"],[4,"Conceitos Fundamentais, Princípios Arquivísticos e Teoria das Três Idades"],[5,"Compreensão e interpretação de textos (gêneros variados)"],[6,"Estruturas lógicas e lógica de argumentação"],[7,"Direito e Processo do Trabalho (Princípios, Relação de Emprego e Contrato)"],[8,"Conceitos básicos e operação com arquivos (Windows 10 e 11)"],[9,"Lei Brasileira de Inclusão — LBI (Lei 13.146/2015) e Direitos da Pessoa com Deficiência"],[0,"Organização Administrativa (Direta e Indireta: autarquias, EP, SEM)"],[1,"Direitos e Garantias Fundamentais (Individuais, Coletivos e Sociais)"],[2,"Processo Administrativo (Planejamento, Organização, Direção e Controle)"],[3,"Instrumentos de Planejamento: PPA, LDO e LOA (Arts. 165-169 CF)"],[4,"Gestão Documental, Protocolo, Classificação e Métodos de Arquivamento"],[5,"Reconhecimento de tipos e gêneros textuais"],[6,"Lógica proposicional (tabelas-verdade, equivalências, De Morgan)"],[7,"Direito e Processo do Trabalho (Jornada, Remuneração, Rescisão e Processo)"],[8,"Google Workspace e Pacote Office (Docs, Planilhas, Apresentações, E-mail)"],[9,"Acessibilidade no Serviço Público (Lei 10.098/00), Atendimento Prioritário (10.048/00) e Acessibilidade Digital"],[0,"Poderes Administrativos (hierárquico, disciplinar, polícia, abuso)"],[1,"Nacionalidade, Direitos Políticos e Partidos Políticos"],[2,"Planejamento Estratégico (SWOT, GUT, BSC, OKRs e indicadores)"],[3,"Créditos Adicionais (suplementares, especiais e extraordinários)"],[4,"Avaliação e Destinação (TTD), Conservação/Preservação e Documentos Digitais"],[5,"Domínio da ortografia oficial"],[6,"Lógica de primeira ordem e diagramas lógicos"],[7,"Legislação Institucional do Órgão (Regimento Interno / Estatuto / Lei Orgânica)"],[8,"Redes de computadores, navegadores, nuvem e mecanismos de busca"],[10,"Ética na Administração Pública, Princípios da Conduta e Decreto nº 1.171/1994"],[0,"Atos Administrativos (requisitos, atributos, espécies e extinção)"],[1,"Organização do Estado e Repartição de Competências"],[2,"Gestão de Processos (BPM, PDCA, Ishikawa, Pareto, 5W2H) e Projetos (PMBOK)"],[3,"Receita e Despesa Pública: classificação, estágios e restos a pagar"],[11,"Conceitos Fundamentais, Dados Pessoais/Sensíveis, Princípios e Bases Legais"],[5,"Mecanismos de coesão textual (referenciação, substituição, conectores)"],[6,"Princípios de contagem e probabilidade"],[7,"Conhecimentos Específicos do Cargo / Área de Formação (ativar com edital)"],[8,"Segurança da informação (malwares, phishing, backup, certificação digital)"],[10,"Deveres, Proibições, Responsabilidade Administrativa e Conflito de Interesses (Lei 12.813/13)"],[0,"Lei nº 8.112/1990 (Provimento, vacância, direitos e vantagens)"],[1,"Administração Pública na CF/88 (Arts. 37 a 41 — Servidores)"],[12,"Recrutamento, Seleção, Desenvolvimento de Pessoas e Gestão por Competências"],[3,"Lei de Responsabilidade Fiscal — LRF (LC nº 101/2000)"],[11,"Direitos dos Titulares, Agentes de Tratamento, Responsabilidade e LGPD no Setor Público"],[5,"Emprego de tempos e modos verbais"],[6,"Operações com conjuntos"],[10,"Integridade, Transparência, Prevenção ao Assédio e Legislação do Serviço Público"],[11,"Conceitos Fundamentais, Dados Pessoais/Sensíveis, Princípios e Bases Legais"],[0,"Lei nº 8.112/1990 (Regime disciplinar e PAD)"],[1,"Poder Legislativo e Processo Legislativo básico"],[12,"Liderança, Motivação, Comunicação Organizacional e Gestão de Conflitos"],[3,"Lei nº 4.320/1964 (normas gerais de direito financeiro)"],[14,"Transparência Ativa/Passiva, Direito de Acesso, Prazos, Sigilo e Responsabilidades"],[5,"Estrutura morfossintática do período (coordenação/subordinação)"],[6,"Problemas aritméticos, geométricos e matriciais"],[15,"Teoria Geral dos Direitos Humanos, DUDH (1948) e Direitos Humanos na CF/88"],[11,"Direitos dos Titulares, Agentes de Tratamento, Responsabilidade e LGPD no Setor Público"],[0,"Processo Administrativo Federal — Lei nº 9.784/1999"],[1,"Poder Executivo (atribuições e responsabilidades)"],[12,"Avaliação de Desempenho, Trabalho em Equipe, Cultura e Clima Organizacional"],[3,"MCASP 11ª Ed. — Procedimentos Contábeis Orçamentários e Demonstrações"],[5,"Emprego dos sinais de pontuação"],[6,"Noções de estatística (média, mediana, moda, desvio, gráficos)"],[14,"Transparência Ativa/Passiva, Direito de Acesso, Prazos, Sigilo e Responsabilidades"],[17,"Lei 14.133/2021: Princípios, Governança e Agentes das Contratações"],[1,"Poder Judiciário, CNJ e Justiça Especializada (Arts. 92 a 126)"],[18,"Governança no Setor Público (Dec. 9.203/17), Princípios e Accountability"],[19,"Tribunais de Contas (Arts. 70-75 CF) e Auditoria Governamental (NBASP)"],[5,"Concordância verbal e nominal"],[17,"Lei 14.133/2021: Fases do Procedimento Licitatório e Modalidades"],[1,"Funções Essenciais à Justiça (MP, Advocacia Pública, Defensoria)"],[18,"Gestão de Riscos (COSO/ISO 31000), Controles Internos, Integridade e Compliance"],[5,"Regência verbal e nominal"],[17,"Lei 14.133/2021: Dispensa e Inexigibilidade de Licitação"],[1,"Controle de Constitucionalidade (difuso e concentrado)"],[18,"Indicadores de Desempenho (6Es) e Gestão Estratégica Pública"],[5,"Emprego do sinal indicativo de crase"],[17,"Lei 14.133/2021: Contratos Administrativos, Gestão/Fiscalização e Sanções"],[20,"Direito Eleitoral OU Direito Civil/CPC (conforme edital-alvo)"],[21,"Conceitos, Tipologias e Ciclo das Políticas Públicas (Agenda e Formulação)"],[5,"Colocação dos pronomes átonos"],[0,"Improbidade Administrativa — Lei nº 8.429/1992 (atualizada)"],[21,"Implementação, Monitoramento, Avaliação, Indicadores Sociais e Participação Social"],[5,"Reescrita de frases e parágrafos (Multibancas: FCC/FGV/Cebraspe)"],[0,"Responsabilidade Civil do Estado e Controle da Administração"],[22,"Administração de Recursos Materiais (classificação, compras e estoques)"],[5,"Correspondência oficial (Manual de Redação da Presidência)"],[0,"Serviços Públicos (Lei 8.987/95) e Terceiro Setor (MROSC — Lei 13.019/14)"]],"DAYS":[[0,5,[0,5],0,[0,5],0],[1,6,[0,5],1,[1,6],-1],[2,7,[0,5],2,[2,7],1],[3,8,[0,5],3,[3,8],-1],[4,9,[0,5],4,[4,9],2],[10,15,[0,6],1,[0,5],1],[11,16,[1,7],2,[1,6],-1],[12,17,[2,8],3,[2,7],0],[13,18,[3,9],0,[3,8],-1],[14,19,[4,5],5,[4,9],3],[20,25,[10,16],2,[0,5],2],[21,26,[11,17],3,[1,6],-1],[22,27,[12,18],0,[2,7],0],[23,28,[13,19],1,[3,8],-1],[24,29,[14,15],6,[4,10],1],[30,35,[20,26],3,[0,5],0],[31,36,[21,27],0,[1,6],-1],[32,37,[22,28],1,[2,7],1],[33,38,[23,29],2,[3,8],-1],[34,39,[24,25],7,[11,10],2],[40,45,[30,36],0,[0,5],1],[41,46,[31,37],1,[1,6],-1],[42,7,[32,38],2,[12,7],2],[43,8,[33,39],3,[3,8],-1],[44,47,[48,35],4,[11,10],0],[49,54,[40,46],1,[0,5],0],[50,55,[41,7],2,[1,6],-1],[51,17,[42,8],3,[12,7],1],[52,18,[43,47],0,[3,8],-1],[53,56,[57,45],5,[14,15],2],[58,62,[49,55],2,[0,5],2],[59,63,[50,17],3,[1,6],-1],[60,27,[51,18],0,[12,7],3],[61,28,[52,56],1,[3,8],-1],[4,9,[64,54],6,[4,9],0],[65,69,[58,63],3,[17,5],1],[66,6,[59,27],0,[1,6],-1],[67,37,[60,28],1,[18,7],0],[68,38,[61,9],2,[19,8],-1],[14,19,[4,62],7,[4,9],2],[70,73,[65,6],0,[17,5],2],[71,16,[66,37],1,[1,6],-1],[72,7,[67,38],2,[18,7],0],[3,8,[68,19],3,[3,8],-1],[24,29,[14,69],4,[4,10],1],[74,77,[70,16],1,[17,5],1],[75,26,[71,7],2,[1,6],-1],[76,17,[72,8],3,[18,7],2],[13,18,[3,29],0,[3,8],-1],[34,39,[24,73],5,[11,10],0],[78,81,[74,26],2,[17,5],2],[79,36,[75,17],3,[20,6],-1],[80,27,[76,18],0,[21,7],1],[23,28,[13,39],1,[3,8],-1],[44,47,[48,77],6,[11,10],3],[82,84,[78,36],3,[0,5],0],[1,46,[79,27],0,[1,6],-1],[83,37,[80,28],1,[21,7],1],[33,38,[23,47],2,[3,8],-1],[53,56,[57,81],7,[14,15],2],[85,87,[82,46],0,[0,5],2],[11,55,[1,37],1,[1,6],-1],[86,7,[83,38],2,[22,7],0],[43,8,[33,56],3,[3,8],-1],[4,9,[64,84],4,[4,9],1],[88,5,[85,55],1,[0,5],1],[21,63,[11,7],2,[1,6],-1],[2,17,[86,8],3,[2,7],0],[52,18,[43,9],0,[3,8],-1],[14,19,[4,87],5,[4,9],2],[0,15,[88,63],2,[0,5],2],[31,6,[21,17],3,[1,6],-1],[12,27,[2,18],0,[2,7],1],[61,28,[52,19],1,[3,8],-1],[24,29,[14,5],6,[4,10],0],[10,25,[0,6],3,[0,5],0],[41,16,[31,27],0,[1,6],-1],[22,37,[12,28],1,[2,7],1],[68,38,[61,29],2,[19,8],-1],[34,39,[24,15],7,[11,10],2],[20,35,[10,16],0,[0,5],1],[50,26,[41,37],1,[1,6],-1],[32,7,[22,38],2,[2,7],2],[3,8,[68,39],3,[3,8],-1],[44,47,[48,25],4,[11,10],0],[30,45,[20,26],1,[0,5],2],[59,36,[50,7],2,[1,6],-1],[42,17,[32,8],3,[12,7],1],[13,18,[3,47],0,[3,8],-1],[53,56,[57,35],5,[14,15],3],[40,54,[30,36],2,[0,5],0],[66,46,[59,17],3,[1,6],-1],[51,27,[42,18],0,[12,7],1],[23,28,[13,56],1,[3,8],-1],[4,9,[64,45],6,[4,9],2],[49,62,[40,46],3,[0,5],1],[71,55,[66,27],0,[1,6],-1],[60,37,[51,28],1,[12,7],2],[33,38,[23,9],2,[3,8],-1],[14,19,[4,54],7,[4,9],0],[58,69,[49,55],0,[0,5],2],[75,63,[71,37],1,[1,6],-1],[67,7,[60,38],2,[18,7],0],[43,8,[33,19],3,[3,8],-1],[24,29,[14,62],4,[4,10],1],[65,73,[58,63],1,[17,5],1],[79,6,[75,7],2,[20,6],-1],[72,17,[67,8],3,[18,7],2],[52,18,[43,29],0,[3,8],-1],[34,39,[24,69],5,[11,10],0],[70,77,[65,6],2,[17,5],2],[1,16,[79,17],3,[1,6],-1],[76,27,[72,18],0,[18,7],1],[61,28,[52,39],1,[3,8],-1],[44,47,[48,73],6,[11,10],3],[74,81,[70,16],3,[17,5],0],[11,26,[1,27],0,[1,6],-1],[80,37,[76,28],1,[21,7],1],[68,38,[61,47],2,[19,8],-1],[53,56,[57,77],7,[14,15],2],[78,84,[74,26],0,[17,5],2],[21,36,[11,37],1,[1,6],-1],[83,7,[80,38],2,[21,7],0],[3,8,[68,56],3,[3,8],-1],[4,9,[64,81],4,[4,9],1],[82,87,[78,36],1,[0,5],1],[31,46,[21,7],2,[1,6],-1],[86,17,[83,8],3,[22,7],2],[13,18,[3,9],0,[3,8],-1],[14,19,[4,84],5,[4,9],0],[85,5,[82,46],2,[0,5],2],[41,55,[31,17],3,[1,6],-1],[2,27,[86,18],0,[2,7],0],[23,28,[13,19],1,[3,8],-1],[24,29,[14,87],6,[4,10],1],[88,15,[85,55],3,[0,5],1],[50,63,[41,27],0,[1,6],-1],[12,37,[2,28],1,[2,7],2],[33,38,[23,29],2,[3,8],-1],[34,39,[24,5],7,[11,10],3],[0,25,[88,63],0,[0,5],2],[59,6,[50,37],1,[1,6],-1],[22,7,[12,38],2,[2,7],0],[43,8,[33,39],3,[3,8],-1],[44,47,[48,15],4,[11,10],1],[10,35,[0,6],1,[0,5],1],[66,16,[59,7],2,[1,6],-1],[32,17,[22,8],3,[2,7],2],[52,18,[43,47],0,[3,8],-1],[53,56,[57,25],5,[14,15],0],[20,45,[10,16],2,[0,5],2],[71,26,[66,17],3,[1,6],-1],[42,27,[32,18],0,[12,7],0],[61,28,[52,56],1,[3,8],-1],[4,9,[64,35],6,[4,9],1],[30,54,[20,26],3,[0,5],1],[75,36,[71,27],0,[1,6],-1],[51,37,[42,28],1,[12,7],2],[68,38,[61,9],2,[19,8],-1],[14,19,[4,45],7,[4,9],0],[40,62,[30,36],0,[0,5],2],[79,46,[75,37],1,[20,6],-1],[60,7,[51,38],2,[12,7],0],[3,8,[68,19],3,[3,8],-1],[24,29,[14,54],4,[4,10],1],[49,69,[40,46],1,[0,5],1],[1,55,[79,7],2,[1,6],-1],[67,17,[60,8],3,[18,7],2],[13,18,[3,29],0,[3,8],-1],[34,39,[24,62],5,[11,10],3],[58,73,[49,55],2,[0,5],2],[11,63,[1,17],3,[1,6],-1],[72,27,[67,18],0,[18,7],0],[23,28,[13,39],1,[3,8],-1],[44,47,[48,69],6,[11,10],1],[65,77,[58,63],3,[17,5],1],[21,6,[11,27],0,[1,6],-1],[76,37,[72,28],1,[18,7],2],[33,38,[23,47],2,[3,8],-1],[53,56,[57,73],7,[14,15],0],[70,81,[65,6],0,[17,5],2],[31,16,[21,37],1,[1,6],-1],[80,7,[76,38],2,[21,7],0],[43,8,[33,56],3,[3,8],-1],[4,9,[64,77],4,[4,9],1],[74,84,[70,16],1,[17,5],1],[41,26,[31,7],2,[1,6],-1],[83,17,[80,8],3,[21,7],2],[52,18,[43,9],0,[3,8],-1],[14,19,[4,81],5,[4,9],3],[78,87,[74,26],2,[17,5],2],[50,36,[41,17],3,[1,6],-1],[86,27,[83,18],0,[22,7],0],[61,28,[52,19],1,[3,8],-1],[24,29,[14,84],6,[4,10],1],[82,5,[78,36],3,[0,5],1],[59,46,[50,27],0,[1,6],-1],[2,37,[86,28],1,[2,7],2],[68,38,[61,29],2,[19,8],-1],[34,39,[24,87],7,[11,10],0],[85,15,[82,46],0,[0,5],2],[66,55,[59,37],1,[1,6],-1],[12,7,[2,38],2,[2,7],0],[3,8,[68,39],3,[3,8],-1],[44,47,[48,5],4,[11,10],1],[88,25,[85,55],1,[0,5],1],[71,63,[66,7],2,[1,6],-1],[22,17,[12,8],3,[2,7],2],[13,18,[3,47],0,[3,8],-1],[53,56,[57,15],5,[14,15],3],[0,35,[88,63],2,[0,5],2],[75,6,[71,17],3,[1,6],-1],[32,27,[22,18],0,[2,7],0],[23,28,[13,56],1,[3,8],-1],[4,9,[64,25],6,[4,9],1],[10,45,[0,6],3,[0,5],1],[79,16,[75,27],0,[20,6],-1],[42,37,[32,28],1,[12,7],2],[33,38,[23,9],2,[3,8],-1],[14,19,[4,35],7,[4,9],0],[20,54,[10,16],0,[0,5],2],[1,26,[79,37],1,[1,6],-1],[51,7,[42,38],2,[12,7],0],[43,8,[33,19],3,[3,8],-1],[24,29,[14,45],4,[4,10],1],[30,62,[20,26],1,[0,5],1],[11,36,[1,7],2,[1,6],-1],[60,17,[51,8],3,[12,7],2],[52,18,[43,29],0,[3,8],-1],[34,39,[24,54],5,[11,10],3],[40,69,[30,36],2,[0,5],2],[21,46,[11,17],3,[1,6],-1],[67,27,[60,18],0,[18,7],0],[61,28,[52,39],1,[3,8],-1],[44,47,[48,62],6,[11,10],1],[49,73,[40,46],3,[0,5],1],[31,55,[21,27],0,[1,6],-1],[72,37,[67,28],1,[18,7],2],[68,38,[61,47],2,[19,8],-1],[53,56,[57,69],7,[14,15],0],[58,77,[49,55],0,[0,5],2],[41,63,[31,37],1,[1,6],-1],[76,7,[72,38],2,[18,7],0],[3,8,[68,56],3,[3,8],-1],[4,9,[64,73],4,[4,9],1],[65,81,[58,63],1,[17,5],1],[50,6,[41,7],2,[1,6],-1],[80,17,[76,8],3,[21,7],2],[13,18,[3,9],0,[3,8],-1],[14,19,[4,77],5,[4,9],3],[70,84,[65,6],2,[17,5],0],[59,16,[50,17],3,[1,6],-1],[83,27,[80,18],0,[21,7],1],[23,28,[13,19],1,[3,8],-1],[24,29,[14,81],6,[4,10],2]]};
+const {DN,BN,TOP}=DATA;
+const EDD=["Língua Portuguesa","Raciocínio Lógico e Estatística","Noções de Informática","Direitos Humanos e Acessibilidade","Legislação TRT-8 e Ética","Direito Constitucional","Direito Administrativo","Administração Geral, Pública e Materiais","AFO e Orçamento Público","Direito e Processo do Trabalho","Licitações e Contratos Administrativos","Arquivologia","Lei Geral de Proteção de Dados (LGPD)","Lei de Acesso à Informação (LAI)","Gestão de Pessoas","Governança Pública e Gestão de Riscos","Políticas Públicas","Acessibilidade, Inclusão e Ética","Direito Eleitoral [Condicional]","Direito Civil e Processo Civil [Condicional]","Controle Externo e Auditoria [Condicional]","Legislação Institucional [Condicional]","Conhecimentos Específicos [Condicional]"];
+const DEF_CARGO=["ambos","ambos","ambos","ambos","ambos","ambos","ambos","ambos","analista","ambos","ambos","ambos","ambos","ambos","ambos","analista","analista","ambos","ambos","analista","analista","ambos","analista"];
+const EDT=[[0,"Compreensão e interpretação de textos (gêneros variados)"],[0,"Reconhecimento de tipos e gêneros textuais"],[0,"Domínio da ortografia oficial"],[0,"Mecanismos de coesão textual (referenciação, substituição, conectores)"],[0,"Emprego de tempos e modos verbais"],[0,"Estrutura morfossintática do período (coordenação/subordinação)"],[0,"Emprego dos sinais de pontuação"],[0,"Concordância verbal e nominal"],[0,"Regência verbal e nominal"],[0,"Emprego do sinal indicativo de crase"],[0,"Colocação dos pronomes átonos"],[0,"Reescrita de frases e parágrafos (estilo FCC)"],[0,"Correspondência oficial (Manual de Redação da Presidência)"],[1,"Estruturas lógicas e lógica de argumentação"],[1,"Lógica proposicional (tabelas-verdade, equivalências, De Morgan)"],[1,"Lógica de primeira ordem e diagramas lógicos"],[1,"Princípios de contagem e probabilidade"],[1,"Operações com conjuntos"],[1,"Problemas aritméticos, geométricos e matriciais"],[1,"Noções de estatística (média, mediana, moda, desvio, gráficos)"],[2,"Conceitos básicos e operação com arquivos (Windows 10 e 11)"],[2,"Google Workspace (Gmail, Drive, Docs, Planilhas, Apresentações, Meet)"],[2,"Redes de computadores, navegadores e mecanismos de busca"],[2,"Segurança da informação (malwares, phishing, backup, certificação)"],[3,"Teoria Geral dos Direitos Humanos e DUDH (1948)"],[3,"Direitos Humanos na CF/88 e tratados internacionais"],[3,"Estatuto da Pessoa com Deficiência — Lei nº 13.146/2015 (LBI)"],[3,"Acessibilidade (Lei 10.098/2000) e Atendimento Prioritário (10.048/2000)"],[3,"Acessibilidade e Sustentabilidade no Judiciário (Res. CNJ 401 e 400)"],[4,"Regimento Interno do TRT da 8ª Região (Parte I)"],[4,"Regimento Interno do TRT da 8ª Região (Parte II)"],[4,"Código de Ética dos Servidores do TRT-8 (Res. TRT8 nº 88/2012)"],[4,"Prevenção ao Assédio e Discriminação (Res. TRT8 067, CNJ 351, CSJT 360)"],[4,"Equidade de Gênero (Res. CNJ 492 e CSJT 368) + Estatuto de Roma / ONU"],[5,"Princípios Fundamentais (Arts. 1º a 4º da CF/88)"],[5,"Direitos e Garantias Fundamentais (Individuais, Coletivos e Sociais)"],[5,"Nacionalidade, Direitos Políticos e Partidos Políticos"],[5,"Organização do Estado e Repartição de Competências"],[5,"Administração Pública na CF/88 (Arts. 37 a 41 — Servidores)"],[5,"Poder Legislativo e Processo Legislativo básico"],[5,"Poder Executivo (atribuições e responsabilidades)"],[5,"Poder Judiciário, CNJ e Justiça do Trabalho (Arts. 92 a 117)"],[5,"Funções Essenciais à Justiça (MP, Advocacia Pública, Defensoria)"],[5,"Controle de Constitucionalidade (difuso e concentrado)"],[6,"Estado, Governo, Administração Pública e Princípios"],[6,"Organização Administrativa (Direta e Indireta: autarquias, EP, SEM)"],[6,"Poderes Administrativos (hierárquico, disciplinar, polícia, abuso)"],[6,"Atos Administrativos (requisitos, atributos, espécies e extinção)"],[6,"Lei nº 8.112/1990 (Provimento, vacância, direitos e vantagens)"],[6,"Lei nº 8.112/1990 (Regime disciplinar e PAD)"],[6,"Processo Administrativo Federal — Lei nº 9.784/1999"],[6,"Licitações e Contratos — Lei nº 14.133/2021 (Parte I: princípios/fases)"],[6,"Licitações e Contratos — Lei nº 14.133/2021 (Parte II: modalidades/contratos)"],[6,"Improbidade Administrativa — Lei nº 8.429/1992 (atualizada)"],[6,"Responsabilidade Civil do Estado e Controle da Administração"],[6,"Lei de Acesso à Informação (12.527/2011) e LGPD (13.709/2018)"],[6,"Serviços Públicos (Lei nº 8.987/1995)"],[6,"Terceiro Setor e Parcerias (OS, OSCIP e MROSC — Lei 13.019/2014)"],[7,"Evolução da Administração Pública no Brasil (Patrimonial, Burocrática, Gerencial)"],[7,"Processo Administrativo (Planejamento, Organização, Direção e Controle)"],[7,"Planejamento Estratégico (SWOT, GUT, BSC, indicadores)"],[7,"Gestão de Processos (BPM, PDCA, Ishikawa, Pareto, 5W2H)"],[7,"Gestão de Projetos (ciclo de vida, escopo, tempo, custo, PMBOK)"],[7,"Governança, Governabilidade, Accountability e Transparência"],[7,"Gestão de Pessoas (liderança, motivação, cultura e clima)"],[7,"Gestão de Pessoas (gestão por competências e avaliação de desempenho)"],[7,"Administração de Recursos Materiais (classificação, compras e estoques)"],[7,"Governança de Contratações no Judiciário (Res. CNJ nº 347/2020)"],[8,"Orçamento Público: conceitos, princípios e ciclo orçamentário"],[8,"Instrumentos de Planejamento: PPA, LDO e LOA (Arts. 165-169 CF)"],[8,"Créditos Adicionais (suplementares, especiais e extraordinários)"],[8,"Receita e Despesa Pública: classificação, estágios e restos a pagar"],[8,"Lei de Responsabilidade Fiscal — LRF (LC nº 101/2000)"],[8,"Lei nº 4.320/1964 (normas gerais de direito financeiro)"],[8,"MCASP 11ª Ed. — Parte I (Procedimentos Contábeis Orçamentários)"],[8,"MCASP 11ª Ed. — Parte V (Demonstrações Contábeis Setor Público)"],[9,"Princípios e fontes do Direito do Trabalho; Relação de emprego"],[9,"Contrato individual de trabalho (alteração, suspensão, interrupção)"],[9,"Rescisão do contrato de trabalho e aviso prévio"],[9,"Duração do trabalho (jornada, horas extras, intervalos, férias)"],[9,"Remuneração, salário, estabilidade e FGTS"],[9,"Organização da Justiça do Trabalho e Princípios Processuais"],[9,"Dissídios individuais, audiências, provas e recursos básicos"],[10,"Lei nº 14.133/2021: âmbito de aplicação, conceitos e definições gerais"],[10,"Princípios das licitações e governança das contratações públicas"],[10,"Agentes públicos nas contratações (agente de contratação, comissão, fiscal e gestor)"],[10,"Fases do procedimento licitatório (preparatória, divulgação, propostas, julgamento, habilitação, recursal e homologação)"],[10,"Modalidades de licitação (pregão, concorrência, concurso, leilão e diálogo competitivo) e critérios de julgamento"],[10,"Contratação direta: dispensa de licitação e inexigibilidade (hipóteses e formalização)"],[10,"Contratos administrativos: formalização, cláusulas exorbitantes, duração, alteração e extinção"],[10,"Gestão e fiscalização contratual, recebimento do objeto e pagamentos"],[10,"Infrações, sanções administrativas, nulidades e meios alternativos de resolução de controvérsias"],[11,"Conceitos fundamentais de arquivologia (arquivo, documento, informação, suporte, gênero e espécie)"],[11,"Princípios arquivísticos (proveniência, organicidade, unicidade, indivisibilidade e cumulatividade)"],[11,"Teoria das três idades (arquivo corrente, intermediário e permanente) e ciclo vital dos documentos"],[11,"Gestão documental (produção, utilização e destinação) e legislação arquivística (Lei nº 8.159/1991)"],[11,"Protocolo: recebimento, registro, autuação, classificação, expedição, distribuição e tramitação"],[11,"Classificação de documentos (plano de classificação) e métodos de arquivamento (alfabético, geográfico, numérico, ideográfico)"],[11,"Avaliação e destinação documental (Tabela de Temporalidade de Documentos — TTD, eliminação e recolhimento)"],[11,"Conservação, preservação, restauração e acondicionamento de acervos documentais"],[11,"Documentos digitais, microfilmagem, digitalização (Decreto nº 10.278/2020) e e-ARQ Brasil"],[12,"Lei nº 13.709/2018: fundamentos, âmbito de aplicação e conceitos fundamentais (art. 5º)"],[12,"Dados pessoais, dados pessoais sensíveis, dados anonimizados e dados de crianças e adolescentes"],[12,"Princípios do tratamento de dados pessoais (finalidade, adequação, necessidade, livre acesso, transparência, segurança)"],[12,"Bases legais para o tratamento de dados pessoais e dados sensíveis (arts. 7º e 11)"],[12,"Direitos dos titulares de dados pessoais, consentimento, revogação e término do tratamento"],[12,"Agentes de tratamento (controlador e operador), encarregado (DPO) e responsabilidade civil"],[12,"LGPD na Administração Pública: regras específicas, compartilhamento de dados e interface com a LAI"],[12,"Segurança, boas práticas, governança, sanções administrativas e papel da ANPD"],[13,"Lei nº 12.527/2011: disposições gerais, abrangência e diretrizes da publicidade como preceito geral"],[13,"Transparência ativa (divulgação proativa em sítios oficiais) e transparência passiva"],[13,"Direito de acesso à informação: pedido de acesso, gratuidade e orientações ao requerente"],[13,"Prazos de atendimento (20 dias + prorrogação), recursos e instâncias recursais (CGU/CMRI)"],[13,"Restrições de acesso: classificação de informações sigilosas (ultrassecreta, secreta, reservada) e informações pessoais"],[13,"Responsabilidades dos agentes públicos e órgãos públicos; condutas ilícitas e sanções"],[14,"Evolução e papel estratégico da Gestão de Pessoas nas organizações públicas"],[14,"Recrutamento e seleção de pessoas: técnicas, fontes e alinhamento ao perfil do cargo"],[14,"Liderança: teorias (traços, comportamentais, contingenciais) e estilos de liderança"],[14,"Motivação no trabalho: teorias de conteúdo e processo (Maslow, Herzberg, McClelland, Vroom, Adams)"],[14,"Comunicação organizacional: fluxos, barreiras, feedback e comunicação assertiva"],[14,"Gestão de conflitos e negociação no ambiente organizacional"],[14,"Avaliação de desempenho: métodos (360°, escala gráfica, escolha forçada, incidentes críticos) e vieses"],[14,"Trabalho em equipe, grupos formais/informais e desenvolvimento de pessoas (T&D e educação corporativa)"],[14,"Cultura organizacional, clima organizacional e qualidade de vida no trabalho (QVT)"],[15,"Governança no setor público: conceitos, mecanismos (liderança, estratégia e controle) e Decreto nº 9.203/2017"],[15,"Princípios da governança pública (capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e transparência)"],[15,"Gestão de riscos no setor público: conceitos, apetite/tolerância a risco e etapas (COSO ERM / ISO 31000)"],[15,"Integridade pública e programas de integridade na Administração Pública"],[15,"Compliance no setor público e prevenção à fraude e à corrupção (Lei Anticorrupção — Lei nº 12.846/2013)"],[15,"Controles internos administrativos e modelo das Três Linhas do IIA"],[15,"Indicadores de desempenho (eficácia, eficiência, efetividade, economicidade, excelência e execução — 6Es)"],[15,"Gestão estratégica no setor público: planejamento institucional, OKRs, BSC e desdobramento de metas"],[15,"Accountability (horizontal, vertical e societal), transparência e controle social"],[16,"Conceitos, fundamentos e tipologias de políticas públicas (distributivas, redistributivas, regulatórias e constitutivas)"],[16,"Ciclo das políticas públicas (formação da agenda, formulação, tomada de decisão, implementação, monitoramento e avaliação)"],[16,"Formulação de políticas públicas: diagnóstico de problemas, alternativas, atores estatais e não estatais"],[16,"Implementação de políticas públicas: abordagens top-down e bottom-up, burocracia de nível de rua e arranjos institucionais"],[16,"Monitoramento e avaliação de políticas públicas (avaliação ex-ante, in itinere e ex-post; eficácia, eficiência e efetividade)"],[16,"Indicadores sociais e ferramentas de mensuração de impacto na gestão pública"],[16,"Participação social (conselhos, conferências, audiências e consultas públicas), gestão pública e políticas sociais"],[17,"Lei Brasileira de Inclusão — LBI (Lei nº 13.146/2015): disposições preliminares, igualdade e não discriminação"],[17,"Acessibilidade no serviço público: barreiras (urbanísticas, arquitetônicas, transportes, comunicações, atitudinais e tecnológicas)"],[17,"Atendimento prioritário (Lei nº 10.048/2000 e LBI) e direitos fundamentais da pessoa com deficiência"],[17,"Inclusão de pessoas com deficiência no trabalho, tecnologia assistiva e desenho universal"],[17,"Acessibilidade digital, acesso à informação e comunicação acessível nos portais públicos (eMAG)"],[17,"Ética na Administração Pública: ética, moral, princípios e valores do serviço público"],[17,"Código de Ética Profissional do Servidor Público Civil (Decreto nº 1.171/1994) e Comissões de Ética (Decreto nº 6.029/2007)"],[17,"Deveres, proibições e responsabilidade administrativa, civil e penal do servidor público"],[17,"Conflito de interesses no exercício de cargo ou emprego público (Lei nº 12.813/2013) e nepotismo (SV nº 13)"],[17,"Integridade, transparência e legislação pertinente ao serviço público (boas práticas e prevenção ao assédio)"],[18,"Organização e competência da Justiça Eleitoral (Código Eleitoral e CF/88)"],[18,"Alistamento eleitoral, domicílio, transferência, cancelamento e exclusão"],[18,"Inelegibilidades constitucionais e infraconstitucionais (LC nº 64/1990)"],[18,"Partidos Políticos (Lei nº 9.096/1995): criação, funcionamento, fidelidade partidária e fundo partidário"],[18,"Eleições (Lei nº 9.504/1997): convenções, registro de candidaturas, propaganda eleitoral e prestação de contas"],[19,"LINDB (Decreto-Lei nº 4.657/1942 — arts. 1º a 30) e vigência/interpretação das normas"],[19,"Parte Geral do Código Civil: pessoas naturais e jurídicas, bens, fatos, atos e negócios jurídicos; prescrição e decadência"],[19,"Obrigações, contratos em geral e responsabilidade civil"],[19,"CPC: normas fundamentais, jurisdição, ação, competência, sujeitos do processo e atos processuais"],[19,"CPC: tutelas provisórias, formação/suspensão/extinção do processo e procedimento comum"],[19,"CPC: cumprimento de sentença, processos nos tribunais e teoria geral dos recursos"],[20,"Sistemas de controle na Administração Pública (arts. 70 a 75 da CF/88) e competências dos Tribunais de Contas"],[20,"Fiscalização contábil, financeira, orçamentária, operacional e patrimonial; tomada e prestação de contas"],[20,"Fundamentos de Auditoria Governamental, normas NBASP/ISSAI e tipos de auditoria (conformidade, operacional e financeira)"],[20,"Planejamento e execução de auditoria: matrizes (planejamento, achados e responsabilização), evidências e papéis de trabalho"],[20,"Relatório de auditoria, parecer prévio, julgamento de contas e sanções aplicadas pelos Tribunais de Contas"],[21,"Regimento Interno e Estrutura Organizacional do órgão-alvo (ativar após publicação do edital)"],[21,"Lei Orgânica / Estatuto dos Servidores Estaduais ou Municipais aplicável ao órgão"],[21,"Plano de Cargos, Carreiras e Remuneração e normativos internos específicos do concurso"],[22,"Tópicos específicos de Gestão, Planejamento e Administração Pública exigidos no edital"],[22,"Legislação temática vinculada à área de atuação do órgão (educação, saúde, meio ambiente, regulação etc.)"],[22,"Tópicos específicos de formação (Física / Ciências Exatas / Análise de Dados, quando aplicável)"]];
+
+const RED_TEMAS=[
+  {b:'FCC',eixo:'Administração Pública & Tecnologia',tema:'Os desafios da transformação digital e do uso da Inteligência Artificial na prestação de serviços públicos eficientes e inclusivos no Brasil.'},
+  {b:'FGV',eixo:'Gestão Pública & Governança',tema:'Governança pública, transparência ativa e integridade institucional como pilares para o fortalecimento da confiança democrática.'},
+  {b:'Cebraspe',eixo:'Direitos Humanos & Inclusão',tema:'A efetivação da Lei Brasileira de Inclusão (LBI) e a eliminação de barreiras atitudinais e digitais no atendimento ao cidadão.'},
+  {b:'FCC',eixo:'Sustentabilidade & Poder Judiciário',tema:'A responsabilidade socioambiental das instituições públicas e a agenda de sustentabilidade (Resolução CNJ nº 400) no serviço público contemporâneo.'},
+  {b:'FGV',eixo:'Ética & Integridade',tema:'Prevenção ao assédio moral e sexual no ambiente institucional: cultura organizacional, acolhimento e responsabilidade administrativa.'},
+  {b:'Cebraspe',eixo:'Proteção de Dados & Transparência',tema:'O equilíbrio entre o direito fundamental de acesso à informação (LAI) e a proteção de dados pessoais (LGPD) na Administração Pública.'},
+  {b:'FCC',eixo:'Políticas Públicas & Desigualdades',tema:'O papel das políticas públicas baseadas em evidências na redução das assimetrias regionais e sociais no Brasil.'},
+  {b:'FGV',eixo:'Eficiência & Burocracia',tema:'Do modelo burocrático ao gerencialismo contemporâneo: limites e avanços na busca pela eficiência sem perda da legalidade.'},
+  {b:'Instituto AOCP',eixo:'Saúde Mental & Trabalho',tema:'Qualidade de vida no trabalho (QVT) e promoção da saúde mental dos servidores públicos diante das novas demandas institucionais.'},
+  {b:'Cebraspe',eixo:'Justiça & Acesso à Cidadania',tema:'A interiorização do acesso à Justiça e o papel dos meios consensuais de solução de conflitos na pacificação social.'},
+  {b:'FCC',eixo:'Comunicação & Linguagem Simples',tema:'A adoção da linguagem simples nos atos e portais públicos como instrumento de democratização e controle social.'},
+  {b:'FGV',eixo:'Contratações & Interesse Público',tema:'Planejamento, gestão de riscos e fiscalização contratual como instrumentos de combate ao desperdício de recursos públicos.'}
+];
+
+const DEF_TARGETS=[
+  {id:1,orgao:'TRT-8 (PA/AP)',cargo:'Analista & Técnico · Área Adm.',banca:'FCC',status:'Previsto',data:'',corte:82},
+  {id:2,orgao:'TRF-1 (1ª Região)',cargo:'Analista & Técnico · Área Adm.',banca:'FGV',status:'Previsto',data:'',corte:80},
+  {id:3,orgao:'TRE-AP',cargo:'Analista & Técnico · Área Adm.',banca:'Cebraspe',status:'Previsto',data:'',corte:80},
+  {id:4,orgao:'ALAP / IFAP (TAE)',cargo:'Analista / Técnico Administrativo',banca:'FGV / AOCP',status:'Previsto',data:'',corte:80}
+];
+
+const KT='planner-2027-theme';
+let THEME=(()=>{try{return localStorage.getItem(KT)==='dark'?'dark':'light'}catch(e){return 'light'}})();
+function applyTheme(t){
+  THEME=t==='dark'?'dark':'light';
+  if(THEME==='dark')document.documentElement.setAttribute('data-theme','dark');
+  else document.documentElement.removeAttribute('data-theme');
+  try{localStorage.setItem(KT,THEME)}catch(e){}
+}
+function toggleTheme(){
+  applyTheme(THEME==='dark'?'light':'dark');
+  render();
+}
+applyTheme(THEME);
+const ICO_MOON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+const ICO_SUN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>';
+const K='planner-2027-v3',$=s=>document.querySelector(s),NX=255,T0=Date.UTC(2027,0,11);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const hoje=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const dt=i=>new Date(T0+(Math.floor(i/5)*7+i%5)*864e5).toISOString().slice(0,10);
+const ix=s=>{const d=Math.round((Date.parse(s+'T00:00:00Z')-T0)/864e5);if(!(d>=0))return -1;const i=Math.floor(d/7)*5+d%7;return d%7<5&&i<NX?i:-1};
+const sd=s=>s.slice(8)+'/'+s.slice(5,7);
+const fd=i=>sd(dt(i));
+const hm=h=>{const m=Math.round(h*60);return String(m/60|0).padStart(2,'0')+':'+String(m%60).padStart(2,'0')+'h'};
+function addDays(iso,days){const ms=Date.parse(iso+'T12:00:00Z')+days*864e5;return new Date(ms).toISOString().slice(0,10)}
+function diffDays(fromIso,toIso){return Math.round((Date.parse(toIso+'T12:00:00Z')-Date.parse(fromIso+'T12:00:00Z'))/864e5)}
+
+/* ---------- Formatação exata de Tempo Líquido (Horas, Minutos e Segundos) ---------- */
+const sesSec=x=>typeof x.sec==='number'?Math.max(0,Math.round(x.sec)):Math.max(0,Math.round((x.m||0)*60));
+const sumSec=l=>l.reduce((a,x)=>a+sesSec(x),0);
+function fmtLiq(totalSec){
+  const s=Math.max(0,Math.round(totalSec||0));
+  const h=Math.floor(s/3600),m=Math.floor((s%3600)/60),r=s%60;
+  const hh=String(h).padStart(2,'0'),mm=String(m).padStart(2,'0'),ss=String(r).padStart(2,'0');
+  return r>0?`${hh}h ${mm}m ${ss}s`:`${hh}h ${mm}m`;
+}
+
+const DS=[...Array(NX)].map((_,i)=>dt(i));
+const sau=()=>{const h=new Date().getHours();return h<12?'Bom dia':h<18?'Boa tarde':'Boa noite'};
+
+let S;try{S=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(!S||!S.done)S={nome:'Yasmim Lima',done:{},doneAt:{},ses:[],F:null,msg:'',edital:{},cargos:[...DEF_CARGO],reds:[],revs:{},revsManual:[],errs:[],sims:[],targets:JSON.parse(JSON.stringify(DEF_TARGETS))};
+if(!S.doneAt)S.doneAt={};
+if(!S.edital)S.edital={};
+if(!S.cargos||S.cargos.length!==EDD.length)S.cargos=[...DEF_CARGO];
+if(!S.reds)S.reds=[];
+if(!S.revs)S.revs={};
+if(!S.revsManual)S.revsManual=[];
+if(!S.errs)S.errs=[];
+if(!S.sims)S.sims=[];
+if(!Array.isArray(S.targets))S.targets=JSON.parse(JSON.stringify(DEF_TARGETS));
+if(typeof S.lastBackup!=='string')S.lastBackup='';
+
+const sv=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const FL=()=>S.F||(S.F=[...Array(NX)].map((_,k)=>({k})));
+S.sel=hoje()<DS[0]?DS[0]:hoje();S.msg=S.msg||'';
+const KC=K+'-timer';
+let C={bid:'',disc:'',top:'',run:0,t0:0,acc:0,toast:'',toastErrBanca:'',hasErrToast:false,chimeDone:false};
+try{const savedC=JSON.parse(localStorage.getItem(KC));if(savedC&&typeof savedC==='object')C={...C,...savedC,toast:''}}catch(e){}
+const svC=()=>{try{localStorage.setItem(KC,JSON.stringify({bid:C.bid,disc:C.disc,top:C.top,run:C.run,t0:C.t0,acc:C.acc}))}catch(e){}};
+let V='hoje',RP=-1,RR=0,SEL_B='',CAL_M=S.sel.slice(0,7);
+let ED_FILT='todos',ED_BUSCA='',ED_OPEN={0:1,5:1,6:1};
+let REV_FILT='due',REV_DISC='todas',REV_CACHE=[];
+let ERR_FILT='ativos',ERR_DISC='todas',ERR_BANCA='todas',ERR_BUSCA='';
+let RED_SHOW_TEMAS=false,EDIT_TARGET_ID=0,PREF_ERR_BANCA='';
+
+/* ---------- Ícones SVG ---------- */
+const ICO={
+  hoje:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>',
+  edt:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h6"/><path d="M9 11h6"/></svg>',
+  prg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>',
+  rev:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>',
+  qst:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>',
+  err:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>',
+  red:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>',
+  cro:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg>',
+  sim:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>',
+  hrs:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>',
+  bkp:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>',
+  menu:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>'
+};
+
+/* ---------- Sons de Estudo (Web Audio API offline) ---------- */
+let SND={ctx:null,node:null,gain:null,type:'',vol:.28};
+function toggleSnd(t){
+  if(SND.type===t){stopSnd();render();return}
+  stopSnd();
+  try{
+    const AC=window.AudioContext||window.webkitAudioContext;
+    if(!SND.ctx)SND.ctx=new AC();
+    if(SND.ctx.state==='suspended')SND.ctx.resume();
+    const sr=SND.ctx.sampleRate,buf=SND.ctx.createBuffer(1,sr*3,sr),d=buf.getChannelData(0);
+    let b0=0,b1=0,b2=0;
+    for(let i=0;i<d.length;i++){
+      const w=Math.random()*2-1;
+      if(t==='white'){d[i]=w*.25}
+      else if(t==='rain'){b0=.98*b0+w*.04;b1=.92*b1+w*.08;d[i]=(b0+b1)*.45}
+      else{b0=.994*b0+w*.015;b1=.96*b1+w*.03;b2=.85*b2+w*.04;d[i]=(b0+b1+b2)*.5}
+    }
+    const src=SND.ctx.createBufferSource();src.buffer=buf;src.loop=true;
+    const g=SND.ctx.createGain();g.gain.value=SND.vol;
+    src.connect(g);g.connect(SND.ctx.destination);src.start();
+    SND.node=src;SND.gain=g;SND.type=t;
+  }catch(e){}
+  render();
+}
+function stopSnd(){try{if(SND.node)SND.node.stop()}catch(e){}SND.node=null;SND.type=''}
+function setVol(v){SND.vol=+v;if(SND.gain)SND.gain.gain.value=SND.vol}
+
+/* ---------- Cronograma com REVISÕES SEPARADAS + REDAÇÃO À PARTE ---------- */
+function blk(k){
+  const[a,b,r,qb,qd,zb]=DATA.DAYS[k],hasRed=zb>=0,L=[];
+  L.push({key:'A',tipo:'Teoria 1',disc:DN[TOP[a][0]],top:TOP[a][1],h:1});
+  L.push({key:'B',tipo:'Teoria 2',disc:DN[TOP[b][0]],top:TOP[b][1],h:1});
+  const revH=hasRed?.75:1;
+  if(r[0]!==undefined)L.push({key:'R1',tipo:'Revisão 1',disc:'Revisão · '+DN[TOP[r[0]][0]],top:TOP[r[0]][1],h:revH,cat:'rev'});
+  if(r[1]!==undefined)L.push({key:'R2',tipo:'Revisão 2',disc:'Revisão · '+DN[TOP[r[1]][0]],top:TOP[r[1]][1],h:revH,cat:'rev'});
+  L.push({key:'Q',tipo:'Questões',disc:'Questões · '+BN[qb],top:qd.map(i=>DN[i]).join(' + '),h:hasRed?.75:1,b:BN[qb]});
+  if(hasRed)L.push({key:'Z',tipo:'Redação (à parte)',disc:'Redação · '+BN[zb],top:'Produção textual à parte (tema discursivo)',h:.75,cat:'red'});
+  return L;
+}
+function blocksAt(j){const it=FL()[j];if(!it)return[];return blk(it.k).filter(b=>!it.only||it.only.includes(b.key)).map(b=>({...b,id:it.k+'|'+b.key,org:it.k!==j?it.k:-1}))}
+const secsBlk=(id,d)=>sumSec(S.ses.filter(x=>x.bid===id&&(!d||x.d===d)));
+const secsDisc=disc=>sumSec(S.ses.filter(x=>x.disc===disc||(x.disc.startsWith('Revisão')&&x.disc.endsWith(' · '+disc))));
+
+function replan(j){
+  const F=FL(),it=F[j];if(!it)return 'Não há metas neste dia.';
+  if(j>=NX-1)return 'Este já é o último dia útil do cronograma (31/12/2027).';
+  const bs=blk(it.k).filter(b=>!it.only||it.only.includes(b.key));
+  const und=bs.filter(b=>!S.done[it.k+'|'+b.key]).map(b=>b.key),dn=bs.filter(b=>S.done[it.k+'|'+b.key]).map(b=>b.key);
+  if(!und.length)return 'Todas as metas deste dia já estão concluídas.';
+  F[j]={k:it.k,only:dn};F.splice(j+1,0,{k:it.k,only:und,redo:1});
+  const over=F.length-NX;
+  return `Replanejado: ${und.length} bloco(s) pendente(s) de ${fd(it.k)} foram movidos para o próximo dia útil.`+(over>0?` Atenção: ${over} item(ns) passaram de 31/12/2027.`:'');
+}
+function replanClick(j){if(RP!==j){RP=j;render();setTimeout(()=>{if(RP===j){RP=-1;render()}},6000);return}RP=-1;S.msg=replan(j);sv();render()}
+function restaurar(){S.F=null;S.msg='Cronograma original restaurado. As metas já concluídas continuam marcadas.';sv();render()}
+function tgl(id){
+  if(S.done[id]){delete S.done[id];delete S.doneAt[id]}
+  else{S.done[id]=1;S.doneAt[id]=S.sel}
+  sv();render();
+}
+function go2(s){if(!s)return;S.sel=s;CAL_M=s.slice(0,7);SEL_B='';sv();render()}
+function step(d){const c=d>0?DS.find(x=>x>S.sel):[...DS].reverse().find(x=>x<S.sel);if(c)go2(c)}
+function estudar(id,autoStart=true){
+  const b=blocksAt(ix(S.sel)).find(x=>x.id===id);
+  if(b){C.bid=id;C.disc=b.disc;C.top=b.top}
+  C.toast='';C.chimeDone=false;
+  if(autoStart){C.acc=0;C.t0=Date.now();C.run=1}
+  svC();V='cro';toggleMenu(false);render();
+}
+function navd(){return `<div class="row" style="margin:12px 0"><button class="s" onclick="step(-1)">← Dia anterior</button><input type="date" value="${S.sel}" onchange="go2(this.value)"><button class="s" onclick="step(1)">Próximo dia →</button></div>`}
+
+function weekOf(s){const d=Math.round((Date.parse(s+'T00:00:00Z')-T0)/864e5);return Math.min(50,Math.max(0,Math.floor(d/7)))}
+const wkPos=w=>[0,1,2,3,4].map(i=>w*5+i).filter(p=>p<NX);
+const wkLabel=w=>sd(DS[w*5])+' a '+sd(DS[Math.min(w*5+4,NX-1)]);
+function wkStats(w){const P=wkPos(w),ds=P.map(p=>DS[p]);let tot=0,dn=0,hrs=0;P.forEach(p=>blocksAt(p).forEach(b=>{tot++;hrs+=b.h;if(S.done[b.id])dn++}));return {tot,dn,hrs,sec:sumSec(S.ses.filter(x=>ds.includes(x.d)))}}
+const totAll=()=>DATA.DAYS.reduce((a,_,k)=>a+blk(k).length,0);
+const doneAll=()=>Object.keys(S.done).length;
+function pickQ(d){S.sel=d;CAL_M=d.slice(0,7);V='qst';toggleMenu(false);sv();render()}
+function toggleMenu(open){$('#side').classList.toggle('open',open);$('#backdrop').classList.toggle('show',open)}
+
+/* ---------- Motor de Revisão Espaçada (24h · 7d · 15d · 30d) ---------- */
+function buildRevQueue(){
+  const map=new Map();
+  const put=(disc,top,d,src)=>{
+    if(!disc||!top)return;
+    const key=disc.trim().toLowerCase()+'||'+top.trim().toLowerCase();
+    const cur=map.get(key);
+    if(!cur||d<cur.baseD){
+      map.set(key,{disc:disc.trim(),top:top.trim(),baseD:d,src});
+    }
+  };
+
+  Object.keys(S.done).forEach(id=>{
+    const parts=id.split('|');
+    if(parts.length!==2)return;
+    const k=+parts[0],key=parts[1];
+    if((key==='A'||key==='B')&&DATA.DAYS[k]){
+      const topIdx=key==='A'?DATA.DAYS[k][0]:DATA.DAYS[k][1];
+      if(TOP[topIdx]){
+        put(DN[TOP[topIdx][0]],TOP[topIdx][1],S.doneAt[id]||dt(k),'cron');
+      }
+    }
+  });
+
+  S.ses.forEach(x=>{
+    if(x.top&&x.disc&&!x.disc.startsWith('Questões')&&!x.disc.startsWith('Redação')&&!x.disc.startsWith('Revisão')){
+      put(x.disc,x.top,x.d,'ses');
+    }
+  });
+
+  S.revsManual.forEach(m=>{
+    if(!m.disc||!m.top)return;
+    const key=m.disc.trim().toLowerCase()+'||'+m.top.trim().toLowerCase();
+    const cur=map.get(key);
+    if(!cur||m.d<=cur.baseD){
+      map.set(key,{disc:m.disc.trim(),top:m.top.trim(),baseD:m.d,src:'man',manId:m.id});
+    }
+  });
+
+  const cycles=[
+    {step:1,label:'24h',cls:''},
+    {step:7,label:'7d',cls:'c7'},
+    {step:15,label:'15d',cls:'c15'},
+    {step:30,label:'30d',cls:'c30'}
+  ];
+
+  const items=[];
+  map.forEach((v,k)=>{
+    cycles.forEach(c=>{
+      const revId=k+'|'+c.step;
+      const due=addDays(v.baseD,c.step);
+      const done=!!S.revs[revId];
+      const status=done?'done':(due<S.sel?'overdue':(due===S.sel?'today':'upcoming'));
+      items.push({
+        revId,
+        disc:v.disc,
+        top:v.top,
+        baseD:v.baseD,
+        due,
+        step:c.step,
+        label:c.label,
+        cls:c.cls,
+        done,
+        status,
+        doneDate:S.revs[revId]||'',
+        manId:v.manId||0
+      });
+    });
+  });
+
+  items.sort((a,b)=>{
+    const ord={overdue:0,today:1,upcoming:2,done:3};
+    if(ord[a.status]!==ord[b.status])return ord[a.status]-ord[b.status];
+    if(a.due!==b.due)return a.due<b.due?-1:1;
+    return a.step-b.step;
+  });
+
+  REV_CACHE=items;
+  return items;
+}
+
+function tglRevByIdx(idx){
+  const it=REV_CACHE[idx];
+  if(!it)return;
+  if(S.revs[it.revId])delete S.revs[it.revId];
+  else S.revs[it.revId]=S.sel;
+  sv();render();
+}
+function startRevTimer(idx){
+  const it=REV_CACHE[idx];
+  if(!it)return;
+  C.bid='';
+  C.disc=`Revisão (${it.label}) · ${it.disc}`;
+  C.top=it.top;
+  C.acc=0;C.t0=Date.now();C.run=1;C.toast='';
+  svC();V='cro';toggleMenu(false);render();
+}
+function addManualRev(){
+  const top=$('#rmt').value.trim();
+  if(!top)return;
+  S.revsManual.unshift({id:Date.now(),d:$('#rmd').value||S.sel,disc:$('#rmdi').value,top});
+  sv();render();
+}
+function delManualRev(manId){
+  S.revsManual=S.revsManual.filter(m=>m.id!==manId);
+  sv();render();
+}
+
+/* ---------- Cálculos do Edital Verticalizado (Analista vs Técnico) ---------- */
+function edStats(){
+  let anTop=0,anTeo=0,anRev=0,anQst=0,anFull=0;
+  let tcTop=0,tcTeo=0,tcRev=0,tcQst=0,tcFull=0;
+  const byDisc=EDD.map((name,dIdx)=>{
+    const cargo=S.cargos[dIdx]||'ambos';
+    const items=EDT.map((x,tIdx)=>({d:x[0],txt:x[1],idx:tIdx})).filter(x=>x.d===dIdx);
+    let teo=0,rev=0,qst=0,full=0;
+    items.forEach(it=>{
+      const st=S.edital[it.idx]||{};
+      if(st.t)teo++;
+      if(st.r)rev++;
+      if(st.q)qst++;
+      if(st.t&&st.r&&st.q)full++;
+    });
+    const tot=items.length;
+    if(cargo==='ambos'||cargo==='analista'){anTop+=tot;anTeo+=teo;anRev+=rev;anQst+=qst;anFull+=full}
+    if(cargo==='ambos'||cargo==='tecnico'){tcTop+=tot;tcTeo+=teo;tcRev+=rev;tcQst+=qst;tcFull+=full}
+    return {dIdx,name,cargo,tot,teo,rev,qst,full,pct:tot?Math.round(teo/tot*100):0,items};
+  });
+  return {
+    an:{tot:anTop,teo:anTeo,rev:anRev,qst:anQst,full:anFull,pct:anTop?Math.round(anTeo/anTop*100):0,pctRev:anTop?Math.round(anRev/anTop*100):0,pctQst:anTop?Math.round(anQst/anTop*100):0},
+    tc:{tot:tcTop,teo:tcTeo,rev:tcRev,qst:tcQst,full:tcFull,pct:tcTop?Math.round(tcTeo/tcTop*100):0,pctRev:tcTop?Math.round(tcRev/tcTop*100):0,pctQst:tcTop?Math.round(tcQst/tcTop*100):0},
+    byDisc
+  };
+}
+function tglEd(idx,k){
+  const cur=S.edital[idx]||{t:0,r:0,q:0};
+  cur[k]=cur[k]?0:1;
+  if(!cur.t&&!cur.r&&!cur.q)delete S.edital[idx];else S.edital[idx]=cur;
+  sv();render();
+}
+function markDiscAll(dIdx,val){
+  EDT.forEach((x,idx)=>{
+    if(x[0]===dIdx){
+      if(val)S.edital[idx]={t:1,r:1,q:1};
+      else delete S.edital[idx];
+    }
+  });
+  sv();render();
+}
+function cycleCargo(dIdx){
+  const ord=['ambos','analista','tecnico'];
+  const cur=S.cargos[dIdx]||'ambos';
+  S.cargos[dIdx]=ord[(ord.indexOf(cur)+1)%3];
+  sv();render();
+}
+
+/* ---------- Painel Direito (Minicalendário + Sequência do dia + Central de Matérias) ---------- */
+function shiftCal(delta){
+  const [y,m]=CAL_M.split('-').map(Number);
+  const d=new Date(Date.UTC(y,m-1+delta,1));
+  CAL_M=d.toISOString().slice(0,7);
+  render();
+}
+function renderCal(){
+  const [y,m]=CAL_M.split('-').map(Number);
+  const first=new Date(Date.UTC(y,m-1,1));
+  const title=first.toLocaleDateString('pt-BR',{month:'long',year:'numeric',timeZone:'UTC'});
+  const startDow=(first.getUTCDay()+6)%7;
+  const daysInMonth=new Date(Date.UTC(y,m,0)).getUTCDate();
+  const th=['SEG','TER','QUA','QUI','SEX','SÁB','DOM','SEM'].map(x=>`<div class="cal-th">${x}</div>`).join('');
+  let cells='';
+  let day=1-startDow;
+  while(day<=daysInMonth){
+    let wkLabelCell='';
+    for(let c=0;c<7;c++,day++){
+      if(day<1||day>daysInMonth){cells+='<div></div>';continue}
+      const iso=`${y}-${String(m).padStart(2,'0')}-${String(day).padStart(2,'0')}`;
+      const j=ix(iso);
+      if(c===0&&j>=0)wkLabelCell=`S${weekOf(iso)+1}`;
+      else if(!wkLabelCell&&j>=0)wkLabelCell=`S${weekOf(iso)+1}`;
+      const isSel=iso===S.sel;
+      const hasDone=j>=0&&(blocksAt(j).some(b=>S.done[b.id])||S.ses.some(x=>x.d===iso));
+      cells+=`<button class="cal-day ${j<0?'off':''} ${isSel?'sel':''} ${hasDone?'has-done':''}" onclick="go2('${iso}')">${day}</button>`;
+    }
+    cells+=`<div class="cal-wk">${wkLabelCell||'—'}</div>`;
+  }
+  return `<div class="rbox"><div class="cal-head"><b>${title}</b><div class="cal-nav"><button onclick="shiftCal(-1)" title="Mês anterior">‹</button><button onclick="shiftCal(1)" title="Próximo mês">›</button></div></div><div class="cal-grid">${th}${cells}</div><div class="row" style="justify-content:space-between;margin-top:10px"><button class="ghost" style="font-size:12px" onclick="go2('${DS[0]}')">Início (11/01)</button><button class="p" style="padding:6px 13px;font-size:12px" onclick="go2(hoje())">Hoje</button></div></div>`;
+}
+function rightPanel(){
+  const j=ix(S.sel),bs=j>=0?blocksAt(j):[];
+  const diaTitle=new Date(S.sel+'T12:00:00Z').toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',weekday:'long',timeZone:'UTC'});
+  let accH=0;
+  const seq=bs.length?bs.map((b,idx)=>{
+    const st=hm(accH);accH+=b.h;
+    const lSec=secsBlk(b.id,S.sel);
+    return `<div class="seq-item"><div class="seq-time">${st}</div><div class="seq-body"><b>${idx+1}º · ${esc(b.disc)}</b><span>${esc(b.top)}</span><small>meta ${hm(b.h)}${lSec>0?` · líquido ${fmtLiq(lSec)}`:''}</small></div></div>`;
+  }).join(''):'<div class="lbl" style="margin-top:6px">Sem blocos programados para esta data.</div>';
+
+  const c={};DATA.DAYS.forEach((_,k)=>blk(k).forEach(b=>{if(b.key!=='A'&&b.key!=='B')return;const r=c[b.disc]||(c[b.disc]={t:0,d:0});r.t++;if(S.done[k+'|'+b.key])r.d++}));
+  const rows=DN.filter(n=>c[n]).map(n=>{
+    const r=c[n],p=Math.round(r.d/r.t*100);
+    const lSec=secsDisc(n);
+    return `<div class="mat"><div class="mat-top"><b>${esc(n)}</b><span class="lbl tabnum">${r.d}/${r.t}${lSec>0?` · ${fmtLiq(lSec)}`:''}</span></div><div class="bar"><i style="width:${p}%"></i></div></div>`;
+  }).join('');
+
+  return `${renderCal()}
+  <div class="rbox">
+    <h3 style="text-transform:capitalize">${diaTitle}</h3>
+    <div class="lbl" style="margin-top:2px">Sequência sugerida (blocos separados)</div>
+    <div style="margin-top:8px">${seq}</div>
+  </div>
+  <div class="rbox">
+    <h3>Central de matérias</h3>
+    <div class="lbl">Teorias concluídas & tempo líquido</div>
+    <div class="mat-list">${rows}</div>
+  </div>`;
+}
+
+/* ---------- Excluir sessão individual ---------- */
+function delSes(idx){
+  if(idx>=0&&idx<S.ses.length){S.ses.splice(idx,1);sv();render()}
+}
+
+/* ---------- View 1: Meu Dia (Painel Principal com Tempo Líquido + Radar Rápido) ---------- */
+function vHoje(){
+  const j=ix(S.sel),w=weekOf(S.sel),W=wkStats(w),bs=j>=0?blocksAt(j):[];
+  const dn=bs.filter(b=>S.done[b.id]).length,pc=bs.length?Math.round(dn/bs.length*100):0,wpc=W.tot?Math.round(W.dn/W.tot*100):0;
+  const ini=DS[0],fim=DS[NX-1],left=DS.filter(d=>d>=S.sel).length;
+  const secHoje=sumSec(S.ses.filter(x=>x.d===S.sel));
+
+  const revAll=buildRevQueue();
+  const revDue=revAll.filter(x=>x.status==='overdue'||x.status==='today').length;
+  const activeErrs=S.errs.filter(x=>!x.dom).length;
+  const datedTargets=S.targets.filter(t=>t.data&&t.data>=S.sel).sort((a,b)=>a.data<b.data?-1:1);
+  const nextT=datedTargets[0]||S.targets[0];
+  const nextTText=nextT?(nextT.data?`${nextT.orgao} · em ${diffDays(S.sel,nextT.data)}d`:`${nextT.orgao} (${nextT.status})`):'Definir concursos-alvo';
+
+  const ch=wkPos(w).map((p,i)=>{
+    const bb=blocksAt(p),h=bb.reduce((a,b)=>a+b.h,0),hd=bb.filter(b=>S.done[b.id]).reduce((a,b)=>a+b.h,0);
+    const hr=sumSec(S.ses.filter(x=>x.d===DS[p]))/3600;
+    return {h,hd,hr,lab:['S','T','Q','Q','S'][i]};
+  });
+
+  const qsList=wkPos(w).map(p=>{
+    const it=FL()[p],q=it&&blk(it.k).find(b=>b.key==='Q'&&(!it.only||it.only.includes('Q')));
+    return q?`<div class="row" style="justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--line);font-size:13px"><span class="lbl tabnum">${fd(p)}</span><b style="flex:1;margin:0 6px">${esc(q.b)}</b><button class="s" style="padding:4px 11px;font-size:12px" onclick="pickQ('${DS[p]}')">Abrir</button></div>`:'';
+  }).join('')||'<div class="lbl">Sem questões pendentes nesta semana.</div>';
+
+  const wkDS=wkPos(w).map(p=>DS[p]);
+  const wkSes=S.ses.filter(x=>wkDS.includes(x.d));
+  const wkQ=wkSes.reduce((a,x)=>a+x.q,0),wkE=wkSes.reduce((a,x)=>a+x.e,0);
+
+  const maxH=Math.max(5,...ch.map(c=>Math.max(c.h,c.hr)));
+  const ptsT=ch.map((c,i)=>`${20+i*55},${62-(c.h/maxH*50)}`).join(' ');
+  const ptsR=ch.map((c,i)=>`${20+i*55},${62-(c.hr/maxH*50)}`).join(' ');
+  const dotsR=ch.map((c,i)=>`<circle cx="${20+i*55}" cy="${62-(c.hr/maxH*50)}" r="3.5" fill="var(--p5)"/>`).join('');
+  const lblSVG=ch.map((c,i)=>`<text x="${20+i*55}" y="76" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--mut)">${c.lab}</text>`).join('');
+
+  const st=Math.max(0,Math.min(w-2,45));
+  const pills=[0,1,2,3,4,5].map(i=>{const x=st+i;return `<button class="pill ${x===w?'on':''}" onclick="go2('${DS[x*5]}')">Semana ${String(x+1).padStart(2,'0')}</button>`}).join('');
+
+  const activeBlk=bs.find(b=>b.id===SEL_B)||bs.find(b=>!S.done[b.id])||bs[0];
+  if(activeBlk&&!SEL_B)SEL_B=activeBlk.id;
+
+  const diaExtenso=new Date(S.sel+'T12:00:00Z').toLocaleDateString('pt-BR',{weekday:'long',day:'2-digit',month:'2-digit',timeZone:'UTC'});
+
+  const lst=bs.length?bs.map(b=>{
+    const dn2=!!S.done[b.id],isSel=activeBlk&&activeBlk.id===b.id;
+    const catCls=b.cat==='rev'?'rev':b.cat==='red'?'red':'';
+    const bSec=secsBlk(b.id,S.sel);
+    return `<div class="blk-item ${dn2?'ok':''} ${isSel?'active':''} ${b.cat==='red'?'apart':''}" onclick="SEL_B='${b.id}';render()">
+      <input class="blk-chk" type="checkbox" ${dn2?'checked':''} onclick="event.stopPropagation();tgl('${b.id}')" title="Concluir bloco">
+      <div class="blk-ico ${catCls}">${b.key}</div>
+      <div class="blk-main">
+        <b>${esc(b.disc)}</b>
+        <span>${esc(b.top)}</span>
+        <div class="blk-liq-row">
+          <span class="liq-pill ${bSec>0?'has':''}">⏱ Tempo líquido: ${fmtLiq(bSec)}</span>
+          ${dn2&&bSec===0?`<button class="ghost" style="padding:1px 7px;font-size:11px" onclick="event.stopPropagation();estudar('${b.id}',false)">+ lançar tempo</button>`:''}
+        </div>
+      </div>
+      <div class="blk-end">
+        <div class="dur-txt">Meta ${hm(b.h)}</div>
+        <span class="tag-sm ${catCls}">${b.org>=0?'Refazer '+fd(b.org):b.tipo}</span>
+      </div>
+    </div>`;
+  }).join(''):`<div class="card soft"><p class="lbl" style="margin:0">${j<0?(S.sel<ini?'Seu plano começa em 11/01/2027.':S.sel>fim?'O plano terminou em 31/12/2027.':'Fim de semana: descanso programado.'):'Nenhuma meta restante neste dia. Elas foram concluídas ou replanejadas.'}</p></div>`;
+
+  const detHtml=activeBlk?(()=>{
+    const dn2=!!S.done[activeBlk.id];
+    const bSec=secsBlk(activeBlk.id,S.sel);
+    const metaSec=Math.round(activeBlk.h*3600);
+    const pctB=bSec>0?Math.min(100,Math.round(bSec/metaSec*100)):(dn2?100:0);
+    const isRed=activeBlk.key==='Z';
+    const blkSessions=S.ses.map((x,idx)=>({...x,idx})).filter(x=>x.bid===activeBlk.id&&x.d===S.sel);
+    const sesListHtml=blkSessions.length?`<div class="ses-mini">
+      <div class="lbl" style="font-size:11px;margin-bottom:4px">Registros deste bloco (${sd(S.sel)}):</div>
+      ${blkSessions.map(x=>`<div class="ses-mini-row">
+        <span>${x.manual?'✍️ Manual':'⏱ Cronômetro'}: <b>${fmtLiq(sesSec(x))}</b>${x.q?` · ${x.q}q`:''}</span>
+        <button class="ghost" style="padding:1px 6px;font-size:11px" onclick="delSes(${x.idx})" title="Remover registro">✕</button>
+      </div>`).join('')}
+    </div>`:'';
+
+    return `<div class="det-box">
+      <div class="row" style="justify-content:space-between">
+        <span class="det-badge">${esc(activeBlk.tipo)} · Meta ${hm(activeBlk.h)}</span>
+        <span class="lbl tabnum">${dn2?'Concluído':'Em aberto'}</span>
+      </div>
+      <div class="det-title">${esc(activeBlk.disc)}</div>
+      <p class="det-sub">${esc(activeBlk.top)}</p>
+      <div class="det-liq-card">
+        <div>
+          <div class="lbl" style="font-size:11px;text-transform:uppercase;letter-spacing:.04em">Tempo líquido estudado</div>
+          <div class="val ${bSec>0?'ok':''}">${fmtLiq(bSec)}</div>
+        </div>
+        <div style="text-align:right">
+          <div class="lbl" style="font-size:11px">Meta do bloco</div>
+          <div style="font-weight:800;font-size:14px">${hm(activeBlk.h)}</div>
+        </div>
+      </div>
+      <div class="bar" style="margin-bottom:10px"><i style="width:${pctB}%"></i></div>
+      ${sesListHtml}
+      <div class="row">
+        <button class="p" onclick="estudar('${activeBlk.id}',true)">▶ Estudar agora</button>
+        <button class="s" onclick="estudar('${activeBlk.id}',false)">+ Tempo manual</button>
+        <button class="s" onclick="tgl('${activeBlk.id}')">${dn2?'Desmarcar':'Concluir'}</button>
+        ${isRed?`<button class="s" onclick="go('red')">Abrir Redação à parte</button>`:''}
+      </div>
+    </div>`;
+  })():`<div class="det-box"><div class="lbl">Selecione um bloco ao lado ou navegue entre os dias úteis do cronograma 2027.</div></div>`;
+
+  return `
+    <div class="greet">
+      <h1>${sau()}, ${esc(S.nome)}!</h1>
+      <p>Hoje (${sd(S.sel)}) você tem <b>${bs.length} bloco(s)</b> · Tempo líquido hoje: <b style="color:var(--p5)">${fmtLiq(secHoje)}</b> · <b>${dn}/${bs.length} finalizado(s)</b>.</p>
+    </div>
+
+    <div class="radar-strip">
+      <div class="radar-pill ${revDue>0?'alert':''}" onclick="go('rev')">
+        <div>
+          <div class="rp-lbl">Revisões 24/7/15/30d</div>
+          <div class="rp-val">${revDue>0?`${revDue} revisão(ões) no radar`:'Tudo em dia por aqui'}</div>
+        </div>
+        <span class="rp-arr">›</span>
+      </div>
+      <div class="radar-pill" onclick="go('sim')">
+        <div>
+          <div class="rp-lbl">Concursos-Alvo</div>
+          <div class="rp-val">${esc(nextTText)}</div>
+        </div>
+        <span class="rp-arr">›</span>
+      </div>
+      <div class="radar-pill" onclick="go('err')">
+        <div>
+          <div class="rp-lbl">Caderno de Erros</div>
+          <div class="rp-val">${activeErrs} ponto(s) ativo(s)</div>
+        </div>
+        <span class="rp-arr">›</span>
+      </div>
+    </div>
+
+    <div class="dash-grid">
+      <div class="card">
+        <div class="k-title"><span>Blocos da semana</span><span class="lbl">Semana ${String(w+1).padStart(2,'0')}/51</span></div>
+        <div class="vchart-wrap">
+          <div class="stat-row">
+            <div class="stat-box"><div class="big tabnum">${W.tot}</div><div class="cap">Planejados</div></div>
+            <div class="stat-box"><div class="big tabnum" style="color:var(--p5)">${W.dn}</div><div class="cap">Finalizados</div></div>
+          </div>
+          <div class="vbars">
+            ${ch.map(c=>`<div class="vbar-col"><div class="vbar-track"><div class="vbar-fill" style="height:${c.h?Math.round(c.hd/c.h*100):0}%"></div></div><span class="vbar-lbl">${c.lab}</span></div>`).join('')}
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="k-title"><span>Tempo líquido estudado</span><span class="lbl">${wpc}% blocos da sem.</span></div>
+        <div class="stat-row">
+          <div class="stat-box"><div class="big tabnum" style="color:var(--p5);font-size:22px">${fmtLiq(secHoje)}</div><div class="cap">Líquido hoje</div></div>
+          <div class="stat-box"><div class="big tabnum" style="font-size:22px">${fmtLiq(W.sec)}</div><div class="cap">Líquido semana</div></div>
+          <div class="stat-box"><div class="big tabnum" style="color:var(--mut);font-size:20px">${hm(W.hrs)}</div><div class="cap">Meta sem.</div></div>
+        </div>
+        <div class="lchart">
+          <svg viewBox="0 0 260 82">
+            <polyline fill="none" stroke="var(--p3)" stroke-width="2" stroke-dasharray="4 4" points="${ptsT}"/>
+            <polyline fill="none" stroke="var(--p5)" stroke-width="2.5" points="${ptsR}"/>
+            ${dotsR}${lblSVG}
+          </svg>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="k-title"><span>Metas do ano (2027)</span><span class="lbl">${left} dias úteis restantes</span></div>
+        <div class="stat-row">
+          <div class="stat-box"><div class="big tabnum">${doneAll()}<span style="font-size:15px;color:var(--mut)">/${totAll()}</span></div><div class="cap">Blocos concluídos</div></div>
+          <div class="stat-box"><div class="big tabnum">${Math.round(doneAll()/totAll()*100)}%</div><div class="cap">Progresso anual</div></div>
+        </div>
+        <div class="bar" style="margin-top:12px"><i style="width:${Math.round(doneAll()/totAll()*100)}%"></i></div>
+      </div>
+
+      <div class="card">
+        <div class="k-title"><span>Questões na semana</span><span class="lbl">${wkQ} feitas · ${wkE} erros</span></div>
+        <div>${qsList}</div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px" id="cron">
+      <div class="row" style="justify-content:space-between;margin-bottom:8px">
+        <div>
+          <h3>Cronograma semanal</h3>
+          <div class="lbl">${wkLabel(w)} · ${hm(W.hrs)} planejadas</div>
+        </div>
+        <div class="row">
+          <button class="s" style="padding:6px 12px;font-size:12.5px" onclick="step(-1)">← Anterior</button>
+          <button class="s" style="padding:6px 12px;font-size:12.5px" onclick="step(1)">Próximo →</button>
+        </div>
+      </div>
+      <div class="pills">${pills}</div>
+      ${S.msg?`<div style="margin-top:10px;padding:10px 14px;background:var(--p1);border:1px solid var(--p3);border-radius:14px;font-size:13px;color:var(--ink)">${esc(S.msg)}</div>`:''}
+    </div>
+
+    <div class="split-sec">
+      <div>
+        <div class="row" style="justify-content:space-between;margin-bottom:10px">
+          <h3 style="text-transform:capitalize">Blocos de ${diaExtenso}</h3>
+          <span class="lbl tabnum">${pc}% concluído · Líquido: <b>${fmtLiq(secHoje)}</b></span>
+        </div>
+        ${lst}
+        ${j>=0?`<div class="row" style="margin-top:12px">
+          <button class="p" onclick="replanClick(${j})">${RP===j?'Confirmar: empurrar pendentes':'Não consegui estudar: replanejar'}</button>
+          <button class="s" onclick="restaurar()">Restaurar original</button>
+        </div>`:''}
+      </div>
+      <div>
+        <h3 style="margin-bottom:10px">Detalhes do bloco</h3>
+        ${detHtml}
+      </div>
+    </div>
+  `;
+}
+
+/* ---------- View 2: Edital Verticalizado Completo (Analista & Técnico) ---------- */
+function cargoBadge(c,dIdx){
+  const map={ambos:'Analista + Técnico',analista:'Analista',tecnico:'Técnico'};
+  return `<span class="cargo-pill ${c}" onclick="event.stopPropagation();cycleCargo(${dIdx})" title="Clique para alternar: Analista + Técnico / Analista / Técnico">${map[c]}</span>`;
+}
+function vEdital(){
+  const st=edStats();
+  const q=ED_BUSCA.trim().toLowerCase();
+  const blocks=st.byDisc.map(d=>{
+    if(ED_FILT==='analista'&&d.cargo==='tecnico')return '';
+    if(ED_FILT==='tecnico'&&d.cargo==='analista')return '';
+    if(ED_FILT==='excl_an'&&d.cargo!=='analista')return '';
+    const visItems=d.items.filter(it=>{
+      const x=S.edital[it.idx]||{};
+      if(ED_FILT==='pend'&&x.t)return false;
+      if(ED_FILT==='conc'&&!x.t)return false;
+      if(q&&!it.txt.toLowerCase().includes(q)&&!d.name.toLowerCase().includes(q))return false;
+      return true;
+    });
+    if(!visItems.length)return '';
+    const open=!!ED_OPEN[d.dIdx]||!!q||ED_FILT==='pend'||ED_FILT==='conc';
+    const rowsHtml=open?`<div class="ed-body">
+      <div class="row" style="justify-content:space-between;padding:6px 6px 8px;border-bottom:1px solid var(--line);margin-bottom:4px">
+        <span class="lbl">Teoria: <b>${d.teo}/${d.tot}</b> · Revisão: <b>${d.rev}/${d.tot}</b> · Questões: <b>${d.qst}/${d.tot}</b></span>
+        <div class="row">
+          <button class="ghost" style="font-size:12px" onclick="markDiscAll(${d.dIdx},1)">Marcar toda matéria</button>
+          <button class="ghost" style="font-size:12px" onclick="markDiscAll(${d.dIdx},0)">Limpar</button>
+        </div>
+      </div>
+      ${visItems.map(it=>{
+        const x=S.edital[it.idx]||{};
+        return `<div class="ed-row">
+          <div class="ed-top-txt ${x.t&&x.r&&x.q?'done-all':''}">${esc(it.txt)}</div>
+          <div class="ed-checks">
+            <button class="chk-chip ${x.t?'on':''}" onclick="tglEd(${it.idx},'t')">${x.t?'✓':'○'} Teoria</button>
+            <button class="chk-chip rev ${x.r?'on':''}" onclick="tglEd(${it.idx},'r')">${x.r?'✓':'○'} Revisão</button>
+            <button class="chk-chip qst ${x.q?'on':''}" onclick="tglEd(${it.idx},'q')">${x.q?'✓':'○'} Questões</button>
+          </div>
+        </div>`;
+      }).join('')}
+    </div>`:'';
+
+    return `<div class="ed-disc">
+      <div class="ed-head" onclick="ED_OPEN[${d.dIdx}]=${open?0:1};render()">
+        <div class="ed-title">
+          <b>${esc(d.name)}</b>
+          ${cargoBadge(d.cargo,d.dIdx)}
+        </div>
+        <div class="ed-meta">
+          <span class="lbl tabnum"><b>${d.teo}/${d.tot}</b> (${d.pct}%)</span>
+          <div class="bar" style="width:90px"><i style="width:${d.pct}%"></i></div>
+          <span class="lbl">${open?'▴':'▾'}</span>
+        </div>
+      </div>
+      ${rowsHtml}
+    </div>`;
+  }).join('')||'<div class="card">Nenhum tópico encontrado para este filtro.</div>';
+
+  return `
+    <div class="row" style="justify-content:space-between;margin-bottom:12px">
+      <div>
+        <h1>Edital verticalizado completo</h1>
+        <p class="lbl" style="margin:3px 0 0">Analista Judiciário & Técnico Judiciário · Clique nos chips para atualizar seu avanço a qualquer momento.</p>
+      </div>
+      <button class="s" onclick="go('prg')">Ver comparativo Analista vs. Técnico →</button>
+    </div>
+
+    <div class="g2" style="margin-bottom:14px">
+      <div class="card" style="border-color:var(--an-bd)">
+        <div class="row" style="justify-content:space-between">
+          <span class="cargo-pill analista">Analista Judiciário</span>
+          <span class="lbl tabnum">${st.an.teo}/${st.an.tot} tópicos</span>
+        </div>
+        <div class="stat-row" style="margin-top:8px">
+          <div class="stat-box"><div class="big tabnum" style="color:var(--an)">${st.an.pct}%</div><div class="cap">Teoria concluída</div></div>
+          <div class="stat-box"><div class="big tabnum" style="font-size:20px">${st.an.pctRev}%</div><div class="cap">Revisados</div></div>
+          <div class="stat-box"><div class="big tabnum" style="font-size:20px">${st.an.pctQst}%</div><div class="cap">Questões</div></div>
+        </div>
+        <div class="bar an" style="margin-top:10px"><i style="width:${st.an.pct}%"></i></div>
+      </div>
+
+      <div class="card" style="border-color:var(--tc-bd)">
+        <div class="row" style="justify-content:space-between">
+          <span class="cargo-pill tecnico">Técnico Judiciário</span>
+          <span class="lbl tabnum">${st.tc.teo}/${st.tc.tot} tópicos</span>
+        </div>
+        <div class="stat-row" style="margin-top:8px">
+          <div class="stat-box"><div class="big tabnum" style="color:var(--tc)">${st.tc.pct}%</div><div class="cap">Teoria concluída</div></div>
+          <div class="stat-box"><div class="big tabnum" style="font-size:20px">${st.tc.pctRev}%</div><div class="cap">Revisados</div></div>
+          <div class="stat-box"><div class="big tabnum" style="font-size:20px">${st.tc.pctQst}%</div><div class="cap">Questões</div></div>
+        </div>
+        <div class="bar tc" style="margin-top:10px"><i style="width:${st.tc.pct}%"></i></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom:14px;padding:14px">
+      <div class="row" style="justify-content:space-between">
+        <div class="pills" style="padding:0">
+          ${[['todos',`Todos (${EDD.length})`],['analista','Analista'],['tecnico','Técnico'],['excl_an','Exclusivo Analista'],['pend','Pendentes'],['conc','Concluídos']].map(([k,l])=>`<button class="pill ${ED_FILT===k?'on':''}" onclick="ED_FILT='${k}';render()">${l}</button>`).join('')}
+        </div>
+        <div class="row">
+          <button class="ghost" style="font-size:12px" onclick="EDD.forEach((_,i)=>ED_OPEN[i]=1);render()">Expandir todas</button>
+          <button class="ghost" style="font-size:12px" onclick="ED_OPEN={};render()">Recolher</button>
+          <input id="ed-search" placeholder="Buscar tópico ou lei..." value="${esc(ED_BUSCA)}" oninput="ED_BUSCA=this.value;render()" style="min-width:200px">
+        </div>
+      </div>
+    </div>
+
+    ${blocks}
+  `;
+}
+
+/* ---------- View 3: Aba dedicada — Progresso Analista & Técnico (%) ---------- */
+function vPrg(){
+  const st=edStats();
+  const anDiscs=st.byDisc.filter(d=>d.cargo==='ambos'||d.cargo==='analista').length;
+  const tcDiscs=st.byDisc.filter(d=>d.cargo==='ambos'||d.cargo==='tecnico').length;
+  const discRows=st.byDisc.map(d=>{
+    const pctR=d.tot?Math.round(d.rev/d.tot*100):0;
+    const pctQ=d.tot?Math.round(d.qst/d.tot*100):0;
+    return `<tr>
+      <td><b>${esc(d.name)}</b></td>
+      <td>${cargoBadge(d.cargo,d.dIdx)}</td>
+      <td class="tabnum">${d.teo}/${d.tot}</td>
+      <td style="min-width:130px"><div class="row" style="gap:6px"><div class="bar ${d.cargo==='analista'?'an':'tc'}" style="flex:1"><i style="width:${d.pct}%"></i></div><b class="tabnum" style="font-size:12px">${d.pct}%</b></div></td>
+      <td class="tabnum">${pctR}%</td>
+      <td class="tabnum">${pctQ}%</td>
+    </tr>`;
+  }).join('');
+
+  return `
+    <div class="row" style="justify-content:space-between;margin-bottom:12px">
+      <div>
+        <h1>Percentual · Analista & Técnico</h1>
+        <p class="lbl" style="margin:3px 0 0">Acompanhe exatamente quanto você já concluiu das matérias de cada cargo.</p>
+      </div>
+      <button class="p" onclick="go('edt')">Atualizar no Edital Verticalizado</button>
+    </div>
+
+    <div class="g2">
+      <div class="card" style="background:linear-gradient(180deg,var(--card) 0%,var(--an-bg) 100%);border-color:var(--an-bd)">
+        <div class="row" style="justify-content:space-between">
+          <h3 style="color:var(--an)">Analista Judiciário (Área Adm.)</h3>
+          <span class="cargo-pill analista">${anDiscs} disciplinas · ${st.an.tot} tópicos</span>
+        </div>
+        <div class="stat-row" style="margin:14px 0 10px">
+          <div class="stat-box"><div class="big tabnum" style="font-size:34px;color:var(--an)">${st.an.pct}%</div><div class="cap">Concluído (Teoria)</div></div>
+          <div class="stat-box"><div class="big tabnum" style="font-size:22px">${st.an.teo}<span style="font-size:14px;color:var(--mut)">/${st.an.tot}</span></div><div class="cap">Tópicos estudados</div></div>
+        </div>
+        <div class="bar an" style="height:11px"><i style="width:${st.an.pct}%"></i></div>
+        <div class="row" style="justify-content:space-between;margin-top:12px;font-size:12.5px">
+          <span>Revisões feitas: <b>${st.an.rev}/${st.an.tot} (${st.an.pctRev}%)</b></span>
+          <span>Baterias de questões: <b>${st.an.qst}/${st.an.tot} (${st.an.pctQst}%)</b></span>
+        </div>
+      </div>
+
+      <div class="card" style="background:linear-gradient(180deg,var(--card) 0%,var(--tc-bg) 100%);border-color:var(--tc-bd)">
+        <div class="row" style="justify-content:space-between">
+          <h3 style="color:var(--tc)">Técnico Judiciário (Área Adm.)</h3>
+          <span class="cargo-pill tecnico">${tcDiscs} disciplinas · ${st.tc.tot} tópicos</span>
+        </div>
+        <div class="stat-row" style="margin:14px 0 10px">
+          <div class="stat-box"><div class="big tabnum" style="font-size:34px;color:var(--tc)">${st.tc.pct}%</div><div class="cap">Concluído (Teoria)</div></div>
+          <div class="stat-box"><div class="big tabnum" style="font-size:22px">${st.tc.teo}<span style="font-size:14px;color:var(--mut)">/${st.tc.tot}</span></div><div class="cap">Tópicos estudados</div></div>
+        </div>
+        <div class="bar tc" style="height:11px"><i style="width:${st.tc.pct}%"></i></div>
+        <div class="row" style="justify-content:space-between;margin-top:12px;font-size:12.5px">
+          <span>Revisões feitas: <b>${st.tc.rev}/${st.tc.tot} (${st.tc.pctRev}%)</b></span>
+          <span>Baterias de questões: <b>${st.tc.qst}/${st.tc.tot} (${st.tc.pctQst}%)</b></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row" style="justify-content:space-between;margin-bottom:10px">
+        <h3>Detalhamento por disciplina</h3>
+        <span class="lbl">Clique na etiqueta do cargo para alternar se necessário</span>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <tr><th>Disciplina</th><th>Cargo</th><th>Tópicos</th><th>% Teoria</th><th>% Revisão</th><th>% Questões</th></tr>
+          ${discRows}
+        </table>
+      </div>
+    </div>
+  `;
+}
+
+/* ---------- View 4: Revisões Espaçadas (24h · 7d · 15d · 30d) ---------- */
+function vRev(){
+  const all=buildRevQueue();
+  const nOver=all.filter(x=>x.status==='overdue').length;
+  const nToday=all.filter(x=>x.status==='today').length;
+  const nNext7=all.filter(x=>x.status==='upcoming'&&x.due<=addDays(S.sel,7)).length;
+  const nDone=all.filter(x=>x.status==='done').length;
+
+  const revDiscs=[...new Set(all.map(x=>x.disc))].sort((a,b)=>a.localeCompare(b,'pt-BR'));
+  if(REV_DISC!=='todas'&&!revDiscs.includes(REV_DISC))REV_DISC='todas';
+  const vis=all.map((it,idx)=>({...it,idx})).filter(it=>{
+    if(REV_DISC!=='todas'&&it.disc!==REV_DISC)return false;
+    if(REV_FILT==='due')return it.status==='overdue'||it.status==='today';
+    if(REV_FILT==='upcoming')return it.status==='upcoming';
+    if(REV_FILT==='done')return it.status==='done';
+    return true;
+  });
+
+  const cardsHtml=vis.length?vis.map(it=>{
+    const stTag=it.status==='overdue'?`<span class="st-pill overdue">Atrasada · prev. ${sd(it.due)}</span>`
+      :it.status==='today'?`<span class="st-pill today">Revisar hoje · ${sd(it.due)}</span>`
+      :it.status==='upcoming'?`<span class="st-pill upcoming">Em ${sd(it.due)}</span>`
+      :`<span class="st-pill done">✓ Concluída${it.doneDate?' em '+sd(it.doneDate):''}</span>`;
+
+    return `<div class="rev-item ${it.status}">
+      <div class="row" style="flex:1;min-width:240px;gap:12px">
+        <div class="rev-cyc ${it.cls}">${it.label}</div>
+        <div style="min-width:0;flex:1">
+          <div class="row" style="gap:6px;margin-bottom:3px">
+            <b style="font-size:13.5px">${esc(it.disc)}</b>
+            ${stTag}
+          </div>
+          <div style="font-size:13px;color:var(--ink)">${esc(it.top)}</div>
+          <div class="lbl" style="font-size:11.5px;margin-top:2px">Estudado em ${sd(it.baseD)} · Ciclo +${it.step} dia(s)</div>
+        </div>
+      </div>
+      <div class="row">
+        ${!it.done?`<button class="s" style="padding:7px 13px;font-size:12.5px" onclick="startRevTimer(${it.idx})">▶ Revisar no timer</button>`:''}
+        <button class="${it.done?'s':'p'}" style="padding:7px 14px;font-size:12.5px" onclick="tglRevByIdx(${it.idx})">${it.done?'Desmarcar':'✓ Concluir'}</button>
+        ${it.manId?`<button class="ghost" style="padding:6px 9px;font-size:12px" onclick="delManualRev(${it.manId})" title="Remover assunto avulso">✕</button>`:''}
+      </div>
+    </div>`;
+  }).join(''):`<div class="card soft"><p class="lbl" style="margin:0">${all.length===0?'Assim que você concluir um bloco de Teoria em "Meu dia" ou registrar uma sessão no Cronômetro, os ciclos de revisão de 24h, 7d, 15d e 30d aparecerão automaticamente aqui!':'Nenhuma revisão nesta categoria para a data selecionada.'}</p></div>`;
+
+  return `
+    <div class="row" style="justify-content:space-between;margin-bottom:12px">
+      <div>
+        <h1>Revisões espaçadas (24h · 7d · 15d · 30d)</h1>
+        <p class="lbl" style="margin:3px 0 0">Geradas automaticamente a partir dos tópicos teóricos que você conclui.</p>
+      </div>
+      <span class="det-badge">Data de referência: ${sd(S.sel)}</span>
+    </div>
+
+    <div class="g4" style="margin-bottom:14px">
+      <div class="card"><div class="lbl">Atrasadas</div><div class="big tabnum" style="font-size:24px;margin-top:4px;color:${nOver?'var(--bad-ink)':'var(--ink)'}">${nOver}</div></div>
+      <div class="card"><div class="lbl">Para hoje (${sd(S.sel)})</div><div class="big tabnum" style="font-size:24px;margin-top:4px;color:var(--p5)">${nToday}</div></div>
+      <div class="card"><div class="lbl">Próximos 7 dias</div><div class="big tabnum" style="font-size:24px;margin-top:4px">${nNext7}</div></div>
+      <div class="card"><div class="lbl">Revisões concluídas</div><div class="big tabnum" style="font-size:24px;margin-top:4px;color:var(--ok-ink)">${nDone}</div></div>
+    </div>
+
+    <div class="card" style="margin-bottom:14px;padding:14px">
+      <div class="row" style="justify-content:space-between;margin-bottom:10px">
+        <div class="pills" style="padding:0">
+          ${[['due',`Hoje & Atrasadas (${nOver+nToday})`],['upcoming',`Próximas (${all.filter(x=>x.status==='upcoming').length})`],['all',`Todas (${all.length})`],['done',`Concluídas (${nDone})`]].map(([k,l])=>`<button class="pill ${REV_FILT===k?'on':''}" onclick="REV_FILT='${k}';render()">${l}</button>`).join('')}
+        </div>
+        ${revDiscs.length>1?`<select onchange="REV_DISC=this.value;render()" style="max-width:230px;padding:7px 11px;font-size:12.5px">
+          <option value="todas">Todas as matérias</option>
+          ${revDiscs.map(d=>`<option value="${esc(d)}" ${REV_DISC===d?'selected':''}>${esc(d)}</option>`).join('')}
+        </select>`:''}
+      </div>
+      <div class="row" style="padding-top:10px;border-top:1px solid var(--line)">
+        <span class="lbl">Adicionar assunto avulso ao ciclo:</span>
+        <input id="rmd" type="date" value="${S.sel}" style="padding:7px 11px;font-size:12.5px">
+        <select id="rmdi" style="max-width:210px;padding:7px 11px;font-size:12.5px">${EDD.map(d=>`<option>${esc(d)}</option>`).join('')}</select>
+        <input id="rmt" placeholder="Tópico estudado por fora..." style="flex:1;min-width:190px;padding:7px 12px;font-size:12.5px">
+        <button class="s" style="padding:7px 13px;font-size:12.5px" onclick="addManualRev()">+ Agendar 24/7/15/30d</button>
+      </div>
+    </div>
+
+    ${cardsHtml}
+  `;
+}
+
+/* ---------- View 5: Questões ---------- */
+function goErrWithBanca(banca){
+  const mainB=BN.slice(0,4).find(x=>banca&&banca.includes(x))||'';
+  PREF_ERR_BANCA=mainB;
+  go('err');
+}
+function saveQ(id,b,topTxt){
+  const q=Math.max(0,+$('#qq').value||0);
+  const e=Math.min(q,Math.max(0,+$('#qe').value||0));
+  const keepSec=sumSec(S.ses.filter(x=>x.bid===id&&x.d===S.sel));
+  S.ses=S.ses.filter(x=>!(x.bid===id&&x.d===S.sel));
+  if(q>0||keepSec>0){
+    S.ses.push({d:S.sel,bid:id,disc:'Questões · '+b,top:topTxt||'Questões do dia',b,sec:keepSec,m:keepSec/60,q,e});
+  }
+  sv();render();
+}
+function vQst(){
+  const j=ix(S.sel);
+  if(j<0)return `<h1>Questões</h1>${navd()}<div class="card">Escolha um dia útil do plano (11/01/2027 a 31/12/2027).</div>`;
+  const it=FL()[j],q=it&&blk(it.k).find(b=>b.key==='Q'&&(!it.only||it.only.includes('Q')));
+  if(!q)return `<h1>Questões</h1>${navd()}<div class="card">Nenhuma bateria de questões neste dia (já concluída ou reprogramada).</div>`;
+  const id=it.k+'|Q',qList=S.ses.filter(s=>s.bid===id&&s.d===S.sel),qSum=qList.reduce((a,s)=>a+(s.q||0),0),eSum=qList.reduce((a,s)=>a+(s.e||0),0),x={q:qSum||'',e:qSum?eSum:''};
+  const ac=x.q?Math.max(0,Math.round((x.q-(x.e||0))/x.q*100)):0;
+  const wk=[0,1,2,3,4].map(i=>{const p=j-j%5+i;if(p>=NX)return '';const t=FL()[p],qq=t&&blk(t.k).find(b=>b.key==='Q'&&(!t.only||t.only.includes('Q')));return qq?`<tr><td class="tabnum"><b>${fd(p)}</b></td><td><span class="tag-sm" style="background:var(--p2);color:var(--p6);padding:3px 9px;border-radius:99px;font-weight:800">${esc(qq.b)}</span></td><td>${esc(qq.top)}</td></tr>`:''}).join('');
+  return `<h1>Questões do dia</h1>${navd()}
+  <div class="card">
+    <div class="row" style="justify-content:space-between">
+      <span class="det-badge">Meta: 50 questões · ${esc(q.b)}</span>
+      <span class="lbl">Tempo previsto: ${hm(q.h)}</span>
+    </div>
+    <h2 style="font-size:20px;margin:12px 0 6px">${esc(q.top)}</h2>
+    ${x.q?`<p class="lbl" style="color:var(--p6)">Desempenho salvo: ${x.q} feitas · ${x.q-(x.e||0)} acertos (${ac}%)</p>`:''}
+    <div class="row" style="margin-top:14px">
+      <label class="lbl">Feitas <input id="qq" type="number" min="0" value="${x.q}" style="width:105px;margin-left:4px"></label>
+      <label class="lbl">Erros <input id="qe" type="number" min="0" value="${x.e}" style="width:105px;margin-left:4px"></label>
+      <button class="p" onclick="saveQ('${id}','${esc(q.b)}','${esc(q.top)}')">Salvar questões</button>
+    </div>
+    ${eSum>0?`<div class="toast-ok" style="max-width:100%;margin-top:14px;background:var(--warn-bg);border-color:var(--warn-bd);color:var(--warn-ink)">
+      <span>Você teve <b>${eSum} erro(s)</b> nesta bateria (${esc(q.b)}). Deseja anotar as pegadinhas agora?</span>
+      <button class="s" style="padding:5px 12px;font-size:12px" onclick="goErrWithBanca('${esc(q.b)}')">Lançar no Caderno de Erros →</button>
+    </div>`:''}
+  </div>
+  <div class="card">
+    <h3 style="margin-bottom:10px">Questões da semana</h3>
+    <div class="tbl-wrap"><table><tr><th>Dia</th><th>Banca</th><th>Matérias</th></tr>${wk}</table></div>
+  </div>`;
+}
+
+/* ---------- View 6: Caderno de Erros & Lei Seca ---------- */
+function addErr(){
+  const erro=$('#eerro').value.trim();
+  const correto=$('#ecor').value.trim();
+  if(!erro&&!correto)return;
+  S.errs.unshift({
+    id:Date.now(),
+    d:S.sel,
+    disc:$('#edisc').value,
+    banca:$('#ebanca').value,
+    tipo:$('#etipo').value,
+    erro:erro||'Questão marcada para revisão de lei seca / conceito.',
+    correto:correto||'Revisar dispositivo legal correspondente.',
+    dom:false
+  });
+  sv();render();
+}
+function tglErrDom(id){
+  const it=S.errs.find(x=>x.id===id);
+  if(it){it.dom=!it.dom;sv();render()}
+}
+function delErr(id){
+  S.errs=S.errs.filter(x=>x.id!==id);
+  sv();render();
+}
+function vErr(){
+  const tot=S.errs.length;
+  const ativos=S.errs.filter(x=>!x.dom).length;
+  const doms=tot-ativos;
+  const bCount={};
+  S.errs.filter(x=>!x.dom).forEach(x=>bCount[x.banca]=(bCount[x.banca]||0)+1);
+  const topBanca=Object.entries(bCount).sort((a,b)=>b[1]-a[1])[0];
+
+  const q=ERR_BUSCA.trim().toLowerCase();
+  const vis=S.errs.filter(it=>{
+    if(ERR_FILT==='ativos'&&it.dom)return false;
+    if(ERR_FILT==='dom'&&!it.dom)return false;
+    if(ERR_DISC!=='todas'&&it.disc!==ERR_DISC)return false;
+    if(ERR_BANCA!=='todas'&&it.banca!==ERR_BANCA)return false;
+    if(q&&!it.erro.toLowerCase().includes(q)&&!it.correto.toLowerCase().includes(q)&&!it.disc.toLowerCase().includes(q))return false;
+    return true;
+  });
+
+  const listHtml=vis.length?vis.map(it=>`<div class="err-card ${it.dom?'dom':''}">
+    <div class="row" style="justify-content:space-between">
+      <div class="row" style="gap:6px">
+        <span class="cargo-pill ambos">${esc(it.disc)}</span>
+        <span class="st-pill upcoming">${esc(it.banca)}</span>
+        <span class="st-pill today">${esc(it.tipo)}</span>
+        <span class="lbl tabnum">${sd(it.d)}</span>
+      </div>
+      <div class="row">
+        <button class="${it.dom?'s':'p'}" style="padding:5px 12px;font-size:12px" onclick="tglErrDom(${it.id})">${it.dom?'✓ Dominado':'Marcar dominado'}</button>
+        <button class="ghost" style="font-size:12px" onclick="delErr(${it.id})">Excluir</button>
+      </div>
+    </div>
+    <div class="err-split">
+      <div class="err-box-bad"><b>✕ Pegadinha / O que eu errei</b>${esc(it.erro)}</div>
+      <div class="err-box-good"><b>✓ Regra correta / Artigo · Súmula</b>${esc(it.correto)}</div>
+    </div>
+  </div>`).join(''):`<div class="card soft"><p class="lbl" style="margin:0">Nenhum registro encontrado com os filtros atuais. Anote suas pegadinhas de banca e artigos mais cobrados acima!</p></div>`;
+
+  return `
+    <div class="row" style="justify-content:space-between;margin-bottom:12px">
+      <div>
+        <h1>Caderno de erros & Lei Seca</h1>
+        <p class="lbl" style="margin:3px 0 0">Transforme os erros das baterias de 50 questões em acertos na prova.</p>
+      </div>
+      <span class="det-badge">${ativos} ativo(s) · ${doms} dominado(s)</span>
+    </div>
+
+    <div class="g4" style="margin-bottom:14px">
+      <div class="card"><div class="lbl">Total mapeado</div><div class="big tabnum" style="font-size:23px;margin-top:4px">${tot}</div></div>
+      <div class="card"><div class="lbl">Ativos para revisar</div><div class="big tabnum" style="font-size:23px;margin-top:4px;color:var(--p5)">${ativos}</div></div>
+      <div class="card"><div class="lbl">Já dominados</div><div class="big tabnum" style="font-size:23px;margin-top:4px;color:var(--ok-ink)">${doms}</div></div>
+      <div class="card"><div class="lbl">Banca com + alertas</div><div class="big" style="font-size:17px;margin-top:6px">${topBanca?`${esc(topBanca[0])} (${topBanca[1]})`:'—'}</div></div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px">Registrar novo erro / artigo-chave</h3>
+      <div class="row" style="margin-bottom:10px">
+        <select id="edisc" style="max-width:250px">${EDD.map(d=>`<option>${esc(d)}</option>`).join('')}</select>
+        <select id="ebanca">${BN.slice(0,4).map(b=>`<option ${PREF_ERR_BANCA===b?'selected':''}>${esc(b)}</option>`).join('')}</select>
+        <select id="etipo">
+          <option>Lei Seca / Prazo</option>
+          <option>Pegadinha de Banca</option>
+          <option>Jurisprudência / Súmula</option>
+          <option>Conceito / Teoria</option>
+          <option>Falta de Atenção</option>
+        </select>
+      </div>
+      <div class="g2" style="margin-bottom:10px">
+        <textarea id="eerro" placeholder="O que eu errei ou qual foi a armadilha da questão?" style="width:100%;height:74px"></textarea>
+        <textarea id="ecor" placeholder="Regra correta, artigo de lei (ex: Art. 37, § 6º CF) ou súmula..." style="width:100%;height:74px"></textarea>
+      </div>
+      <button class="p" onclick="addErr()">Salvar no caderno de erros</button>
+    </div>
+
+    <div class="card" style="margin-bottom:14px;padding:14px">
+      <div class="row" style="justify-content:space-between">
+        <div class="pills" style="padding:0">
+          ${[['ativos',`Ativos (${ativos})`],['dom',`Dominados (${doms})`],['todos',`Todos (${tot})`]].map(([k,l])=>`<button class="pill ${ERR_FILT===k?'on':''}" onclick="ERR_FILT='${k}';render()">${l}</button>`).join('')}
+        </div>
+        <div class="row">
+          <select onchange="ERR_DISC=this.value;render()" style="max-width:190px;padding:7px 11px;font-size:12.5px">
+            <option value="todas">Todas as matérias</option>
+            ${EDD.map(d=>`<option value="${esc(d)}" ${ERR_DISC===d?'selected':''}>${esc(d)}</option>`).join('')}
+          </select>
+          <select onchange="ERR_BANCA=this.value;render()" style="padding:7px 11px;font-size:12.5px">
+            <option value="todas">Todas bancas</option>
+            ${BN.slice(0,4).map(b=>`<option value="${esc(b)}" ${ERR_BANCA===b?'selected':''}>${esc(b)}</option>`).join('')}
+          </select>
+          <input id="err-search" placeholder="Buscar lei ou palavra..." value="${esc(ERR_BUSCA)}" oninput="ERR_BUSCA=this.value;render()" style="min-width:170px;padding:7px 12px;font-size:12.5px">
+        </div>
+      </div>
+    </div>
+
+    ${listHtml}
+  `;
+}
+
+/* ---------- View 7: Redação (à parte) + Banco de Temas ---------- */
+function useRedTema(idx){
+  const t=RED_TEMAS[idx];
+  if(!t)return;
+  RED_SHOW_TEMAS=false;
+  render();
+  setTimeout(()=>{
+    const rb=$('#rb'),rt=$('#rt'),ro=$('#ro');
+    if(rb)rb.value=t.b;
+    if(rt)rt.value=t.tema;
+    if(ro&&!ro.value)ro.value='Eixo temático: '+t.eixo;
+    if(rt)rt.focus();
+  },20);
+}
+function addRed(){
+  const tema=$('#rt').value.trim();
+  if(!tema)return;
+  S.reds.unshift({
+    id:Date.now(),
+    d:$('#rd').value||S.sel,
+    b:$('#rb').value||'FCC',
+    tema,
+    nota:$('#rn').value.trim(),
+    obs:$('#ro').value.trim()
+  });
+  sv();render();
+}
+function delRed(id){S.reds=S.reds.filter(x=>x.id!==id);sv();render()}
+function vRed(){
+  const rows=S.reds.length?S.reds.map(r=>`<tr>
+    <td class="tabnum"><b>${sd(r.d)}</b></td>
+    <td><span class="cargo-pill ambos">${esc(r.b)}</span></td>
+    <td><b>${esc(r.tema)}</b>${r.obs?`<div class="lbl" style="font-size:12px;margin-top:2px">${esc(r.obs)}</div>`:''}</td>
+    <td class="tabnum"><b>${esc(r.nota||'—')}</b></td>
+    <td><button class="ghost" style="font-size:12px" onclick="delRed(${r.id})">Excluir</button></td>
+  </tr>`).join(''):'<tr><td colspan="5" class="lbl">Nenhuma redação registrada ainda. Use o formulário acima ou escolha um tema inédito sugerido.</td></tr>';
+
+  const temasDrawer=RED_SHOW_TEMAS?`<div class="tema-grid">
+    ${RED_TEMAS.map((t,idx)=>`<div class="tema-card">
+      <div>
+        <div class="row" style="justify-content:space-between;margin-bottom:5px">
+          <span class="cargo-pill ambos">${esc(t.b)}</span>
+          <span class="lbl" style="font-size:11px">${esc(t.eixo)}</span>
+        </div>
+        <div style="font-size:13px;font-weight:700;color:var(--ink);line-height:1.35">${esc(t.tema)}</div>
+      </div>
+      <button class="s" style="padding:6px 12px;font-size:12px;align-self:flex-start" onclick="useRedTema(${idx})">Usar este tema</button>
+    </div>`).join('')}
+  </div>`:'';
+
+  return `
+    <div class="row" style="justify-content:space-between;margin-bottom:12px">
+      <div>
+        <h1>Redação (à parte)</h1>
+        <p class="lbl" style="margin:3px 0 0">Espaço exclusivo para planejar e registrar suas redações separadamente dos blocos teóricos.</p>
+      </div>
+      <div class="row">
+        <button class="s" onclick="RED_SHOW_TEMAS=!RED_SHOW_TEMAS;render()">${RED_SHOW_TEMAS?'Fechar banco de temas':'💡 Banco de temas inéditos (12)'}</button>
+        <span class="det-badge">${S.reds.length} redação(ões)</span>
+      </div>
+    </div>
+
+    ${RED_SHOW_TEMAS?`<div class="card" style="margin-bottom:14px">
+      <div class="row" style="justify-content:space-between">
+        <h3>Temas inéditos (estilo FCC, FGV e Cebraspe)</h3>
+        <span class="lbl">Clique em "Usar este tema" para preencher o formulário abaixo</span>
+      </div>
+      ${temasDrawer}
+    </div>`:''}
+
+    <div class="card">
+      <h3 style="margin-bottom:12px">Registrar nova redação</h3>
+      <div class="row" style="margin-bottom:10px">
+        <input id="rd" type="date" value="${S.sel}">
+        <select id="rb">${BN.slice(0,4).map(b=>`<option>${esc(b)}</option>`).join('')}</select>
+        <input id="rn" placeholder="Nota (ex: 8,5 / 10)" style="width:150px">
+      </div>
+      <div class="row" style="margin-bottom:10px">
+        <input id="rt" placeholder="Tema da redação ou estudo de caso..." style="flex:1;min-width:260px">
+      </div>
+      <div class="row" style="margin-bottom:12px">
+        <textarea id="ro" placeholder="Anotações de estrutura, tese, repertório ou pontos a melhorar (opcional)..." style="width:100%;height:78px"></textarea>
+      </div>
+      <button class="p" onclick="addRed()">Salvar redação</button>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px">Histórico de redações</h3>
+      <div class="tbl-wrap">
+        <table>
+          <tr><th>Data</th><th>Banca</th><th>Tema / Observações</th><th>Nota</th><th></th></tr>
+          ${rows}
+        </table>
+      </div>
+    </div>
+  `;
+}
+
+/* ---------- View 8: Cronômetro + Tempo Líquido + Registro Manual (Horas e Minutos) ---------- */
+const el=()=>C.acc+(C.run?Date.now()-C.t0:0);
+function fmtT(ms){const t=Math.floor(ms/1000);return [t/3600|0,t%3600/60|0,t%60].map(x=>String(x).padStart(2,'0')).join(':')}
+function flipDigits(str){
+  const [hh,mm,ss]=str.split(':');
+  return `<div class="flip-pair"><div class="flip-digit">${hh[0]}</div><div class="flip-digit">${hh[1]}</div></div>
+  <div class="flip-sep"><i></i><i></i></div>
+  <div class="flip-pair"><div class="flip-digit">${mm[0]}</div><div class="flip-digit">${mm[1]}</div></div>
+  <div class="flip-sep"><i></i><i></i></div>
+  <div class="flip-pair"><div class="flip-digit">${ss[0]}</div><div class="flip-digit">${ss[1]}</div></div>`;
+}
+function playChime(){
+  try{
+    const AC=window.AudioContext||window.webkitAudioContext;
+    if(!SND.ctx)SND.ctx=new AC();
+    if(SND.ctx.state==='suspended')SND.ctx.resume();
+    const now=SND.ctx.currentTime;
+    [523.25,659.25,783.99].forEach((freq,idx)=>{
+      const osc=SND.ctx.createOscillator(),g=SND.ctx.createGain();
+      osc.type='sine';osc.frequency.value=freq;
+      g.gain.setValueAtTime(0.001,now+idx*0.16);
+      g.gain.exponentialRampToValueAtTime(0.14,now+idx*0.16+0.04);
+      g.gain.exponentialRampToValueAtTime(0.001,now+idx*0.16+0.42);
+      osc.connect(g);g.connect(SND.ctx.destination);
+      osc.start(now+idx*0.16);osc.stop(now+idx*0.16+0.45);
+    });
+  }catch(e){}
+}
+function runC(){if(C.run){C.acc=el();C.run=0}else{C.t0=Date.now();C.run=1}svC();render()}
+function zeroC(){C.acc=0;C.run=0;C.toast='';C.chimeDone=false;svC();render()}
+function pickT(v){if(!v)return;const x=EDT[+v];C.disc=EDD[x[0]];C.top=x[1];C.bid='';C.toast='';C.chimeDone=false;svC();render()}
+function pickFreeDisc(d){C.disc=d;C.bid='';C.toast='';svC();render()}
+function setFreeTop(v){C.top=v;if(!C.disc)C.disc='Geral';if(C.bid)C.bid='';svC();render()}
+
+function activeBlockMeta(){
+  if(!C.bid)return null;
+  const parts=C.bid.split('|');
+  if(parts.length!==2||!DATA.DAYS[+parts[0]])return null;
+  return blk(+parts[0]).find(b=>b.key===parts[1])||null;
+}
+
+function regC(){
+  const q=Math.max(0,+$('#cq').value||0),e=Math.min(q,Math.max(0,+$('#ce').value||0));
+  const sec=Math.round(el()/1000);
+  if(sec<=0&&!q){
+    C.toast='Inicie o cronômetro antes de registrar ou use o lançamento manual abaixo.';
+    render();
+    return;
+  }
+  const discName=C.disc||'Geral',bancaVal=$('#cb').value;
+  S.ses.push({d:S.sel,bid:C.bid||'',disc:discName,top:C.top,b:bancaVal,sec,m:sec/60,q,e,manual:false});
+  if(C.bid&&$('#cdone')&&$('#cdone').checked){S.done[C.bid]=1;S.doneAt[C.bid]=S.sel}
+  C.acc=0;C.run=0;C.chimeDone=false;svC();
+  const totHoje=sumSec(S.ses.filter(x=>x.d===S.sel));
+  C.hasErrToast=e>0;C.toastErrBanca=bancaVal;
+  C.toast=`Tempo líquido registrado: +${fmtLiq(sec)} em ${discName}${q?` (${q}q · ${e} erro(s))`:''} · Total líquido hoje (${sd(S.sel)}): ${fmtLiq(totHoje)}`;
+  sv();render();
+}
+
+function regManualCro(){
+  const h=Math.max(0,parseInt($('#cmh').value,10)||0);
+  const m=Math.max(0,parseInt($('#cmm').value,10)||0);
+  const q=Math.max(0,+$('#cq').value||0),e=Math.min(q,Math.max(0,+$('#ce').value||0));
+  const sec=h*3600+m*60;
+  if(sec<=0&&!q){
+    C.toast='Informe pelo menos 1 hora ou 1 minuto no registro manual.';
+    render();
+    return;
+  }
+  const discName=C.disc||'Geral',bancaVal=$('#cb').value;
+  S.ses.push({d:S.sel,bid:C.bid||'',disc:discName,top:C.top,b:bancaVal,sec,m:sec/60,q,e,manual:true});
+  if(C.bid&&$('#cdone')&&$('#cdone').checked){S.done[C.bid]=1;S.doneAt[C.bid]=S.sel}
+  const totHoje=sumSec(S.ses.filter(x=>x.d===S.sel));
+  C.hasErrToast=e>0;C.toastErrBanca=bancaVal;
+  C.toast=`Tempo manual registrado: +${fmtLiq(sec)} em ${discName}${q?` (${q}q · ${e} erro(s))`:''} · Total líquido hoje (${sd(S.sel)}): ${fmtLiq(totHoje)}`;
+  sv();render();
+}
+
+setInterval(()=>{
+  if(!C.run)return;
+  const ms=el(),curSec=Math.floor(ms/1000);
+  const t=$('#tm');if(t)t.innerHTML=flipDigits(fmtT(ms));
+  const f=$('#foco');if(f)f.textContent=fmtLiq(curSec);
+  const tp=$('#top-live');if(tp)tp.textContent=fmtT(ms);
+  const bm=activeBlockMeta();
+  if(bm){
+    const prevSec=secsBlk(C.bid,S.sel);
+    const metaSec=Math.round(bm.h*3600);
+    const pct=Math.min(100,Math.round((prevSec+curSec)/metaSec*100));
+    const pb=$('#cro-meta-bar');if(pb)pb.style.width=pct+'%';
+    const pt=$('#cro-meta-txt');if(pt)pt.textContent=`${fmtLiq(prevSec+curSec)} / ${hm(bm.h)} (${pct}%)`;
+    if(!C.chimeDone&&prevSec+curSec>=metaSec){C.chimeDone=true;playChime()}
+  }
+},500);
+
+function vCro(){
+  const grp=EDD.map((d,i)=>`<optgroup label="${esc(d)}">${EDT.map((x,n)=>x[0]===i?`<option value="${n}">${esc(x[1])}</option>`:'').join('')}</optgroup>`).join('');
+  const discOpts=['Geral',...EDD].map(d=>`<option value="${esc(d)}" ${(C.disc||'Geral')===d?'selected':''}>${esc(d)}</option>`).join('');
+  const blkLiq=C.bid?secsBlk(C.bid,S.sel):0;
+  const bm=activeBlockMeta();
+  const curSec=Math.floor(el()/1000);
+  const metaSec=bm?Math.round(bm.h*3600):0;
+  const pctMeta=metaSec?Math.min(100,Math.round((blkLiq+curSec)/metaSec*100)):0;
+  return `<h1>Cronômetro & Tempo Líquido</h1>
+  <div class="row" style="margin:12px 0">
+    <select onchange="pickT(this.value)" style="max-width:100%;flex:1;min-width:210px"><option value="">Escolha o subtópico do edital</option>${grp}</select>
+    <select onchange="pickFreeDisc(this.value)" style="max-width:230px" title="Disciplina da sessão">${discOpts}</select>
+    <input placeholder="ou digite um tópico / revisão livre" value="${esc(C.top)}" onchange="setFreeTop(this.value)" style="flex:1;min-width:180px">
+  </div>
+  <div class="card cro-stage">
+    <div class="row" style="justify-content:center;gap:8px">
+      <span class="det-badge">${esc(C.disc||'Cronômetro livre')}</span>
+      ${bm?`<span class="liq-pill has">⏱ Meta do bloco: <span id="cro-meta-txt">${fmtLiq(blkLiq+curSec)} / ${hm(bm.h)} (${pctMeta}%)</span></span>`:''}
+    </div>
+    ${bm?`<div class="bar" style="max-width:340px;margin:10px auto 0;height:7px"><i id="cro-meta-bar" style="width:${pctMeta}%"></i></div>`:''}
+    <p style="margin:8px 0 0;font-weight:700;color:var(--ink)">${esc(C.top||'Selecione um subtópico acima ou inicie o foco livre')}</p>
+    <div class="flip-wrap" id="tm">${flipDigits(fmtT(el()))}</div>
+    <div class="lbl" style="margin-bottom:14px">Tempo atual na tela: <b id="foco" style="color:var(--ink)">${fmtLiq(curSec)}</b></div>
+    <div class="row" style="justify-content:center">
+      <button class="p" style="padding:11px 26px" onclick="runC()">${C.run?'❚❚ Pausar':'▶ Iniciar'}</button>
+      <button class="s" style="padding:11px 22px" onclick="zeroC()">Zerar</button>
+    </div>
+
+    <div class="row" style="justify-content:center;margin-top:18px">
+      <input id="cq" type="number" min="0" placeholder="Questões" style="width:110px">
+      <input id="ce" type="number" min="0" placeholder="Erros" style="width:100px">
+      <select id="cb"><option value="">Banca</option>${BN.map(b=>`<option>${esc(b)}</option>`).join('')}</select>
+      <button class="p" onclick="regC()">Registrar no tempo de estudos</button>
+    </div>
+
+    ${C.bid?`<div class="row" style="justify-content:center;margin-top:10px">
+      <label class="lbl" style="display:inline-flex;align-items:center;gap:6px;cursor:pointer">
+        <input id="cdone" type="checkbox" style="width:16px;height:16px;accent-color:var(--p5)" ${S.done[C.bid]?'checked':''}>
+        Marcar este bloco como concluído ao salvar
+      </label>
+    </div>`:''}
+
+    ${C.toast?`<div class="toast-ok"><span>✓ ${esc(C.toast)}</span><div class="row" style="gap:6px">${C.hasErrToast?`<button class="s" style="padding:5px 12px;font-size:12px" onclick="goErrWithBanca('${esc(C.toastErrBanca)}')">Anotar erros →</button>`:''}<button class="s" style="padding:5px 12px;font-size:12px" onclick="go('hoje')">Ver em Meu dia</button></div></div>`:''}
+
+    <div class="manual-box">
+      <div class="row" style="justify-content:space-between;margin-bottom:8px">
+        <h3>Registrar tempo manual (sem cronômetro)</h3>
+        <span class="lbl">Data: <b>${sd(S.sel)}</b> · Matéria: <b>${esc(C.disc||'Geral')}</b></span>
+      </div>
+      <div class="row">
+        <label class="lbl">Horas <input id="cmh" type="number" min="0" max="24" placeholder="0" style="width:86px;margin-left:4px"></label>
+        <label class="lbl">Minutos <input id="cmm" type="number" min="0" max="59" placeholder="0" style="width:92px;margin-left:4px"></label>
+        <button class="p" onclick="regManualCro()">Registrar tempo manual</button>
+      </div>
+      <div class="lbl" style="margin-top:7px;font-size:12px">Use quando tiver estudado por fora do cronômetro. Os campos de Questões, Erros e Banca acima também são aproveitados se preenchidos.</div>
+    </div>
+
+    <div class="sound-bar">
+      <h3 style="margin-bottom:10px">Sons para estudar</h3>
+      <div class="row">
+        <button class="snd-btn ${SND.type==='white'?'on':''}" onclick="toggleSnd('white')">▶ Ruído branco</button>
+        <button class="snd-btn ${SND.type==='rain'?'on':''}" onclick="toggleSnd('rain')">▶ Chuva</button>
+        <button class="snd-btn ${SND.type==='lib'?'on':''}" onclick="toggleSnd('lib')">▶ Biblioteca</button>
+        <label class="row lbl" style="margin-left:6px">Volume <input type="range" min="0" max="0.8" step="0.02" value="${SND.vol}" oninput="setVol(this.value)" style="width:110px"></label>
+      </div>
+      <p class="lbl" style="margin:10px 0 0;font-weight:600">Sons sintetizados pelo próprio planner, em loop, sem internet. Continuam tocando se você trocar de aba.</p>
+    </div>
+  </div>`;
+}
+
+/* ---------- View 9: Simulados & Radar de Concursos-Alvo ---------- */
+function saveTarget(id){
+  const t=S.targets.find(x=>x.id===id);
+  if(!t)return;
+  t.orgao=$('#torg').value.trim()||t.orgao;
+  t.cargo=$('#tcar').value.trim()||t.cargo;
+  t.banca=$('#tban').value.trim()||t.banca;
+  t.status=$('#tsta').value;
+  t.data=$('#tdat').value;
+  t.corte=Math.min(100,Math.max(50,+$('#tcor').value||80));
+  EDIT_TARGET_ID=0;
+  sv();render();
+}
+function addTarget(){
+  const nid=Date.now();
+  S.targets.push({id:nid,orgao:'Novo Concurso',cargo:'Analista / Técnico',banca:'FCC / FGV',status:'Previsto',data:'',corte:80});
+  EDIT_TARGET_ID=nid;
+  sv();render();
+}
+function delTarget(id){
+  S.targets=S.targets.filter(x=>x.id!==id);
+  if(EDIT_TARGET_ID===id)EDIT_TARGET_ID=0;
+  sv();render();
+}
+function addSim(){
+  const nome=$('#snome').value.trim()||'Simulado Completo';
+  const tot=Math.max(1,+$('#stot').value||100);
+  const ac=Math.min(tot,Math.max(0,+$('#sac').value||0));
+  S.sims.unshift({
+    id:Date.now(),
+    d:$('#sd').value||S.sel,
+    nome,
+    banca:$('#sbanca').value,
+    tot,
+    ac,
+    pct:Math.round(ac/tot*100),
+    red:$('#sred').value.trim(),
+    tempo:$('#stempo').value.trim(),
+    obs:$('#sobs').value.trim()
+  });
+  sv();render();
+}
+function delSim(id){
+  S.sims=S.sims.filter(x=>x.id!==id);
+  sv();render();
+}
+function vSim(){
+  const targetsHtml=S.targets.map(t=>{
+    if(EDIT_TARGET_ID===t.id){
+      return `<div class="target-card" style="background:var(--card);border-color:var(--p5)">
+        <div class="row"><input id="torg" value="${esc(t.orgao)}" placeholder="Órgão" style="flex:1"><input id="tban" value="${esc(t.banca)}" placeholder="Banca" style="width:120px"></div>
+        <div class="row"><input id="tcar" value="${esc(t.cargo)}" placeholder="Cargo" style="flex:1"></div>
+        <div class="row">
+          <select id="tsta">${['Previsto','Autorizado','Banca Definida','Edital Aberto','Inscrita'].map(st=>`<option ${t.status===st?'selected':''}>${st}</option>`).join('')}</select>
+          <input id="tdat" type="date" value="${t.data}">
+          <label class="lbl">Corte % <input id="tcor" type="number" min="50" max="100" value="${t.corte}" style="width:74px"></label>
+        </div>
+        <div class="row">
+          <button class="p" style="padding:6px 14px;font-size:12.5px" onclick="saveTarget(${t.id})">Salvar</button>
+          <button class="s" style="padding:6px 12px;font-size:12.5px" onclick="EDIT_TARGET_ID=0;render()">Cancelar</button>
+          <button class="ghost" style="font-size:12px;margin-left:auto" onclick="delTarget(${t.id})">Remover</button>
+        </div>
+      </div>`;
+    }
+    let cdHtml=`<span class="cd-badge soft">Sem data definida</span>`;
+    if(t.data){
+      const df=diffDays(S.sel,t.data);
+      cdHtml=df>0?`<span class="cd-badge">Faltam ${df} dia(s) · ${sd(t.data)}</span>`:(df===0?`<span class="cd-badge">Prova hoje!</span>`:`<span class="cd-badge soft">Realizada em ${sd(t.data)}</span>`);
+    }
+    return `<div class="target-card">
+      <div class="row" style="justify-content:space-between">
+        <span class="st-pill ${t.status==='Edital Aberto'||t.status==='Inscrita'?'today':'upcoming'}">${esc(t.status)}</span>
+        ${cdHtml}
+      </div>
+      <div>
+        <b style="font-size:15px;color:var(--ink)">${esc(t.orgao)}</b>
+        <div class="lbl" style="font-size:12px">${esc(t.cargo)} · Banca: <b>${esc(t.banca)}</b> · Corte alvo: <b>${t.corte}%</b></div>
+      </div>
+      <div class="row" style="justify-content:flex-end;margin-top:auto">
+        <button class="ghost" style="font-size:12px;padding:4px 9px" onclick="EDIT_TARGET_ID=${t.id};render()">✎ Editar data / status</button>
+      </div>
+    </div>`;
+  }).join('');
+
+  const avgSim=S.sims.length?Math.round(S.sims.reduce((a,x)=>a+x.pct,0)/S.sims.length):0;
+  const bestSim=S.sims.length?Math.max(...S.sims.map(x=>x.pct)):0;
+  const chr=[...S.sims].reverse().slice(-8);
+  const simChart=chr.length>=2?(()=>{
+    const stepX=chr.length>1?440/(chr.length-1):0;
+    const pts=chr.map((s,i)=>`${30+i*stepX},${105-(s.pct*0.85)}`).join(' ');
+    const dots=chr.map((s,i)=>`<circle cx="${30+i*stepX}" cy="${105-(s.pct*0.85)}" r="4" fill="var(--p5)"/><text x="${30+i*stepX}" y="${96-(s.pct*0.85)}" text-anchor="middle" font-size="10" font-weight="800" fill="var(--ink)">${s.pct}%</text><text x="${30+i*stepX}" y="122" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--mut)">${sd(s.d)}</text>`).join('');
+    const y80=105-(80*0.85);
+    return `<div style="margin-top:12px">
+      <div class="lbl" style="font-size:11.5px;margin-bottom:4px">Curva de evolução (% de acertos vs. linha tracejada de 80%)</div>
+      <svg viewBox="0 0 500 130" style="width:100%;height:125px;display:block">
+        <line x1="25" y1="${y80}" x2="475" y2="${y80}" stroke="var(--ok-ink)" stroke-width="1.5" stroke-dasharray="4 4" opacity=".6"/>
+        <polyline fill="none" stroke="var(--p5)" stroke-width="2.5" points="${pts}"/>
+        ${dots}
+      </svg>
+    </div>`;
+  })():'';
+
+  const simRows=S.sims.length?S.sims.map(s=>`<tr>
+    <td class="tabnum"><b>${sd(s.d)}</b></td>
+    <td><b>${esc(s.nome)}</b>${s.obs?`<div class="lbl" style="font-size:11.5px">${esc(s.obs)}</div>`:''}</td>
+    <td><span class="cargo-pill ambos">${esc(s.banca)}</span></td>
+    <td class="tabnum">${s.ac}/${s.tot}</td>
+    <td class="tabnum"><span class="st-pill ${s.pct>=80?'done':'today'}">${s.pct}%</span></td>
+    <td class="tabnum">${esc(s.red||'—')}</td>
+    <td class="tabnum">${esc(s.tempo||'—')}</td>
+    <td><button class="ghost" style="font-size:12px" onclick="delSim(${s.id})">Excluir</button></td>
+  </tr>`).join(''):'<tr><td colspan="8" class="lbl">Nenhum simulado completo registrado ainda.</td></tr>';
+
+  return `
+    <div class="row" style="justify-content:space-between;margin-bottom:12px">
+      <div>
+        <h1>Simulados & Radar de Concursos</h1>
+        <p class="lbl" style="margin:3px 0 0">Acompanhe a contagem regressiva dos seus editais-alvo e a evolução nos simulados.</p>
+      </div>
+      <button class="s" onclick="addTarget()">+ Adicionar concurso-alvo</button>
+    </div>
+
+    <div class="card">
+      <div class="row" style="justify-content:space-between;margin-bottom:10px">
+        <h3>Radar de Concursos-Alvo</h3>
+        <span class="lbl">Edite para inserir a data da prova assim que sair o edital</span>
+      </div>
+      <div class="target-grid">${targetsHtml}</div>
+    </div>
+
+    <div class="card">
+      <div class="row" style="justify-content:space-between;margin-bottom:10px">
+        <h3>Registrar simulado completo</h3>
+        <span class="lbl">Média geral: <b>${avgSim}%</b> · Melhor marca: <b style="color:var(--ok-ink)">${bestSim}%</b></span>
+      </div>
+      <div class="row" style="margin-bottom:10px">
+        <input id="sd" type="date" value="${S.sel}">
+        <input id="snome" placeholder="Nome (ex: Simulado 01 TRT-8 Gran)" style="flex:1;min-width:200px">
+        <select id="sbanca">${BN.slice(0,4).map(b=>`<option>${esc(b)}</option>`).join('')}</select>
+      </div>
+      <div class="row" style="margin-bottom:10px">
+        <label class="lbl">Questões <input id="stot" type="number" min="1" value="60" style="width:85px;margin-left:4px"></label>
+        <label class="lbl">Acertos <input id="sac" type="number" min="0" placeholder="0" style="width:85px;margin-left:4px"></label>
+        <input id="sred" placeholder="Nota discursiva (opc.)" style="width:155px">
+        <input id="stempo" placeholder="Tempo (ex: 3h45m)" style="width:145px">
+      </div>
+      <div class="row" style="margin-bottom:12px">
+        <input id="sobs" placeholder="Matérias que mais derrubaram a nota ou estratégia de prova..." style="flex:1;min-width:240px">
+        <button class="p" onclick="addSim()">Salvar simulado</button>
+      </div>
+      ${simChart}
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px">Histórico de simulados (${S.sims.length})</h3>
+      <div class="tbl-wrap">
+        <table>
+          <tr><th>Data</th><th>Simulado</th><th>Banca</th><th>Acertos</th><th>%</th><th>Redação</th><th>Tempo</th><th></th></tr>
+          ${simRows}
+        </table>
+      </div>
+    </div>
+  `;
+}
+
+/* ---------- View 10: Horas Líquidas e Consolidado ---------- */
+function addM(){
+  const h=Math.max(0,parseInt($('#mh').value,10)||0);
+  const m=Math.max(0,parseInt($('#mm').value,10)||0);
+  const q=Math.max(0,+$('#mq').value||0);
+  const e=Math.min(q,Math.max(0,+$('#me').value||0));
+  const sec=h*3600+m*60;
+  if(!sec&&!q)return;
+  S.ses.push({d:$('#md').value||S.sel,bid:'',disc:$('#mdi').value,top:($('#mtop').value||'').trim(),b:'',sec,m:sec/60,q,e,manual:true});
+  sv();render();
+}
+function vHrs(){
+  const s=S.sel,M=s.slice(0,7),Y=s.slice(0,4),j=ix(s),W=j>=0?[0,1,2,3,4].map(i=>j-j%5+i).filter(p=>p<NX):[],WS=W.map(p=>DS[p]),pd={};
+  const mSes=S.ses.map((x,idx)=>({...x,idx})).filter(x=>x.d.slice(0,7)===M);
+  mSes.forEach(x=>pd[x.disc]=(pd[x.disc]||0)+sesSec(x));
+  const totS=Object.values(pd).reduce((a,b)=>a+b,0)||1;
+  const rows=Object.entries(pd).sort((a,b)=>b[1]-a[1]).map(([k,sc])=>`<tr><td><b>${esc(k)}</b><div class="bar" style="margin-top:5px;max-width:260px"><i style="width:${Math.round(sc/totS*100)}%"></i></div></td><td class="tabnum" style="text-align:right"><b>${fmtLiq(sc)}</b></td></tr>`).join('')||'<tr><td colspan=2 class="lbl">Nada registrado neste mês.</td></tr>';
+  const sesLogRows=mSes.slice().reverse().slice(0,25).map(x=>`<tr>
+    <td class="tabnum"><b>${sd(x.d)}</b></td>
+    <td><b>${esc(x.disc)}</b>${x.top?`<div class="lbl" style="font-size:11.5px">${esc(x.top)}</div>`:''}</td>
+    <td><span class="st-pill upcoming">${x.manual?'Manual':'Cronômetro'}</span></td>
+    <td class="tabnum"><b>${fmtLiq(sesSec(x))}</b></td>
+    <td class="tabnum">${x.q?`${x.q} (${x.q-(x.e||0)} ac.)`:'—'}</td>
+    <td><button class="ghost" style="font-size:12px" onclick="delSes(${x.idx})" title="Excluir registro">✕</button></td>
+  </tr>`).join('')||'<tr><td colspan="6" class="lbl">Nenhum registro de estudo neste mês ainda.</td></tr>';
+  const cons=[...Array(12)].map((_,i)=>{const k=`${Y}-${String(i+1).padStart(2,'0')}`,ss=S.ses.filter(x=>x.d.slice(0,7)===k),du=DS.filter(d=>d.startsWith(k)).length,q=ss.reduce((a,x)=>a+(x.q||0),0),e=ss.reduce((a,x)=>a+(x.e||0),0),mn=new Date(Date.UTC(+Y,i,15)).toLocaleDateString('pt-BR',{month:'long',timeZone:'UTC'});return `<tr><td style="text-transform:capitalize"><b>${mn}</b></td><td class="tabnum">${du}</td><td class="tabnum">${du*50}</td><td class="tabnum">${q}</td><td class="tabnum">${Math.max(0,q-e)}</td><td class="tabnum">${e}</td><td class="tabnum"><b>${q?Math.max(0,Math.round((q-e)/q*100)):0}%</b></td><td class="tabnum"><b>${fmtLiq(sumSec(ss))}</b></td></tr>`}).join('');
+  return `<h1>Horas líquidas e consolidado</h1>
+  <div class="g4" style="margin-top:14px">
+    <div class="card"><div class="lbl">Líquido · Dia ${sd(s)}</div><div class="big tabnum" style="font-size:21px;margin-top:4px;color:var(--p5)">${fmtLiq(sumSec(S.ses.filter(x=>x.d===s)))}</div></div>
+    <div class="card"><div class="lbl">Semana · meta ${W.length*5}h</div><div class="big tabnum" style="font-size:21px;margin-top:4px">${fmtLiq(sumSec(S.ses.filter(x=>WS.includes(x.d))))}</div></div>
+    <div class="card"><div class="lbl">Mês (${M})</div><div class="big tabnum" style="font-size:21px;margin-top:4px">${fmtLiq(sumSec(S.ses.filter(x=>x.d.slice(0,7)===M)))}</div></div>
+    <div class="card"><div class="lbl">Ano ${Y}</div><div class="big tabnum" style="font-size:21px;margin-top:4px">${fmtLiq(sumSec(S.ses.filter(x=>x.d.startsWith(Y))))}</div></div>
+  </div>
+  <div class="card">
+    <h3 style="margin-bottom:10px">Lançamento manual por disciplina</h3>
+    <div class="row" style="margin-bottom:8px">
+      <input id="md" type="date" value="${s}">
+      <select id="mdi" style="max-width:250px">${EDD.map(d=>`<option>${esc(d)}</option>`).join('')}</select>
+      <input id="mtop" placeholder="Tópico estudado (opc. — entra nas revisões 24/7/15/30d)" style="flex:1;min-width:210px">
+    </div>
+    <div class="row">
+      <input id="mh" type="number" min="0" max="24" placeholder="Horas" style="width:95px">
+      <input id="mm" type="number" min="0" max="59" placeholder="Minutos" style="width:105px">
+      <input id="mq" type="number" min="0" placeholder="Questões" style="width:105px">
+      <input id="me" type="number" min="0" placeholder="Erros" style="width:90px">
+      <button class="p" onclick="addM()">Adicionar</button>
+    </div>
+  </div>
+  <div class="card">
+    <h3 style="margin-bottom:8px">Mês · tempo líquido por matéria</h3>
+    <div class="tbl-wrap"><table>${rows}</table></div>
+  </div>
+  <div class="card">
+    <div class="row" style="justify-content:space-between;margin-bottom:8px">
+      <h3>Registros lançados no mês (${mSes.length})</h3>
+      <span class="lbl">Você pode excluir qualquer registro incorreto no ✕</span>
+    </div>
+    <div class="tbl-wrap"><table><tr><th>Data</th><th>Disciplina / Tópico</th><th>Origem</th><th>Tempo</th><th>Questões</th><th></th></tr>${sesLogRows}</table></div>
+  </div>
+  <div class="card">
+    <h3 style="margin-bottom:8px">Consolidado do ano (${Y})</h3>
+    <div class="tbl-wrap"><table><tr><th>Mês</th><th>Dias úteis</th><th>Meta questões</th><th>Feitas</th><th>Acertos</th><th>Erros</th><th>% acerto</th><th>Tempo líquido</th></tr>${cons}</table></div>
+  </div>`;
+}
+
+/* ---------- View 11: Backup (com Exportar/Importar arquivo para Notebook, Tablet & Celular) ---------- */
+function exportBkpFile(){
+  const now=new Date();
+  S.lastBackup=`${sd(hoje())} às ${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')}`;
+  S.theme=THEME;
+  sv();
+  const blob=new Blob([JSON.stringify(S,null,2)],{type:'application/json'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download=`planner-2027-v8-backup-${hoje()}.json`;
+  a.click();
+  URL.revokeObjectURL(a.href);
+  render();
+}
+function importBkpFile(ev){
+  const f=ev.target.files&&ev.target.files[0];
+  if(!f)return;
+  const r=new FileReader();
+  r.onload=()=>{
+    $('#bk').value=r.result;
+    restore();
+  };
+  r.readAsText(f);
+}
+function restore(){
+  try{
+    const o=JSON.parse($('#bk').value);
+    if(!o.done)throw 0;
+    S=o;
+    if(!S.doneAt)S.doneAt={};
+    if(!S.edital)S.edital={};
+    if(!S.cargos)S.cargos=[...DEF_CARGO];
+    if(!S.reds)S.reds=[];
+    if(!S.revs)S.revs={};
+    if(!S.revsManual)S.revsManual=[];
+    if(!S.errs)S.errs=[];
+    if(!S.sims)S.sims=[];
+    if(!Array.isArray(S.targets))S.targets=JSON.parse(JSON.stringify(DEF_TARGETS));
+if(typeof S.lastBackup!=='string')S.lastBackup='';
+    if(S.theme==='dark'||S.theme==='light')applyTheme(S.theme);
+    sv();render();
+    $('#bm').textContent='Backup restaurado com sucesso!';
+  }catch(e){$('#bm').textContent='Não consegui ler este backup.'}
+}
+function resetAll(){
+  if(!RR){RR=1;render();setTimeout(()=>{if(RR){RR=0;render()}},6000);return}
+  RR=0;
+  S={nome:S.nome,done:{},doneAt:{},ses:[],F:null,msg:'',edital:{},cargos:[...DEF_CARGO],reds:[],revs:{},revsManual:[],errs:[],sims:[],targets:JSON.parse(JSON.stringify(DEF_TARGETS))};
+  sv();render();
+}
+function vBkp(){return `<h1>Backup & Transferência (PC / Tablet / Celular)</h1>
+  <div class="card" style="margin-top:14px">
+    <p class="lbl" style="margin-top:0">Como o planner funciona 100% offline dentro do navegador, cada aparelho guarda seus dados localmente. Para transferir seu progresso entre notebook, tablet e celular, baixe o arquivo <code>.json</code> abaixo e importe no outro aparelho.</p>
+    <div class="row" style="margin-bottom:12px">
+      <button class="p" onclick="exportBkpFile()">⬇ Baixar arquivo de backup (.json)</button>${S.lastBackup?`<span class="st-pill done">Último backup: ${esc(S.lastBackup)}</span>`:""}
+      <label class="s" style="padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);font:800 13.5px 'Nunito',sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:6px">
+        ⬆ Importar arquivo de backup
+        <input type="file" accept=".json,application/json" onchange="importBkpFile(event)" style="display:none">
+      </label>
+    </div>
+    <textarea id="bk" style="width:100%;height:150px;font:12px monospace">${esc(JSON.stringify(S))}</textarea>
+    <div class="row" style="margin-top:12px">
+      <button class="s" onclick="$('#bk').select()">Selecionar texto</button>
+      <button class="s" onclick="restore()">Restaurar texto colado</button>
+      <button class="s" onclick="resetAll()">${RR?'Clique de novo para apagar tudo':'Apagar tudo'}</button>
+    </div>
+    <p id="bm" class="lbl" style="color:var(--p6);margin-bottom:0"></p>
+  </div>`;
+}
+
+/* ---------- Navegação, Resumo Lateral e Renderização ---------- */
+const NAV=[
+  ['hoje','Meu dia'],
+  ['edt','Edital verticalizado'],
+  ['prg','Analista & Técnico'],
+  ['rev','Revisões 24/7/15/30d'],
+  ['qst','Questões'],
+  ['err','Caderno de erros'],
+  ['red','Redação (à parte)'],
+  ['cro','Cronômetro'],
+  ['sim','Simulados & Editais'],
+  ['hrs','Horas e consolidado'],
+  ['bkp','Backup']
+];
+const VIEW={hoje:vHoje,edt:vEdital,prg:vPrg,rev:vRev,qst:vQst,err:vErr,red:vRed,cro:vCro,sim:vSim,hrs:vHrs,bkp:vBkp};
+function go(v){V=v;toggleMenu(false);render()}
+
+function sideStats(){
+  const s=S.sel,j=ix(s),w=weekOf(s),W=wkStats(w),bs=j>=0?blocksAt(j):[];
+  const dn=bs.filter(b=>S.done[b.id]).length;
+  const secHoje=sumSec(S.ses.filter(x=>x.d===s));
+  const wkDS=wkPos(w).map(p=>DS[p]);
+  const wkSes=S.ses.filter(x=>wkDS.includes(x.d));
+  const wkQ=wkSes.reduce((a,x)=>a+x.q,0),wkE=wkSes.reduce((a,x)=>a+x.e,0);
+  const accW=wkQ?Math.max(0,Math.round((wkQ-wkE)/wkQ*100)):0;
+  const ed=edStats();
+  const revDue=buildRevQueue().filter(x=>x.status==='overdue'||x.status==='today').length;
+  const errAct=S.errs.filter(x=>!x.dom).length;
+  return {s,w,W,bs,dn,secHoje,wkQ,accW,ed,revDue,errAct};
+}
+
+function renderSide(){
+  const st=sideStats();
+  const badges={
+    hoje:`${st.dn}/${st.bs.length}`,
+    edt:`${st.ed.an.tot}`,
+    prg:`${st.ed.an.pct}%`,
+    rev:st.revDue?`${st.revDue}`:'',
+    qst:`${st.wkQ}`,
+    err:st.errAct?`${st.errAct}`:'',
+    red:`${S.reds.length}`,
+    cro:C.run?'Ativo':(C.acc>0?'Pausado':''),
+    sim:S.sims.length?`${S.sims.length}`:'',
+    hrs:fmtLiq(st.W.sec).replace(/ \d+s$/,''),
+    bkp:''
+  };
+  const navb=x=>{
+    const b=badges[x[0]];
+    const isLive=(x[0]==='cro'&&C.run)||(x[0]==='rev'&&st.revDue>0);
+    return `<button class="nav-btn ${V===x[0]?'on':''}" onclick="go('${x[0]}')">
+      <span class="nav-btn-l">${ICO[x[0]]}<span>${x[1]}</span></span>
+      ${b?`<span class="nav-badge ${isLive?'live':''}">${b}</span>`:''}
+    </button>`;
+  };
+
+  $('#side').innerHTML=`
+    <div class="side-top">
+      <div class="brand">
+        <div class="brand-mark">P</div>
+        <div><div class="brand-title">planner</div><div class="brand-sub">Concursos 2027 · V8</div></div>
+      </div>
+      <div class="row" style="gap:5px">
+        <button class="side-theme" onclick="toggleTheme()" title="${THEME==='dark'?'Mudar para modo claro (Rosa Pastel)':'Mudar para modo escuro (Preto & Cinza Pastel)'}" aria-label="Alternar tema">${THEME==='dark'?ICO_SUN:ICO_MOON}</button>
+        <button class="side-close" onclick="toggleMenu(false)" aria-label="Fechar menu">✕</button>
+      </div>
+    </div>
+
+    <div class="side-summary">
+      <div class="side-sum-head">
+        <span>Sem ${String(st.w+1).padStart(2,'0')} · ${sd(st.s)}</span>
+        <small>${st.dn}/${st.bs.length} blocos</small>
+      </div>
+      <div class="side-kpis">
+        <div class="skpi" onclick="go('hrs')">
+          <div class="sk-lbl"><span>Líquido sem.</span><span>›</span></div>
+          <div class="sk-val">${fmtLiq(st.W.sec).replace(/ \d+s$/,'')}</div>
+          <div class="sk-sub">Hoje: ${fmtLiq(st.secHoje)}</div>
+        </div>
+        <div class="skpi" onclick="go('qst')">
+          <div class="sk-lbl"><span>Questões</span><span>›</span></div>
+          <div class="sk-val">${st.wkQ} <span style="font-size:10.5px;color:var(--mut)">(${st.accW}%)</span></div>
+          <div class="sk-sub">Meta: 250/sem</div>
+        </div>
+      </div>
+      <div class="side-cargos" onclick="go('prg')" title="Ver progresso Analista e Técnico">
+        <div class="sc-row">
+          <div class="sc-top"><span style="color:var(--an)">Analista</span><span class="tabnum">${st.ed.an.pct}%</span></div>
+          <div class="bar an" style="height:6px"><i style="width:${st.ed.an.pct}%"></i></div>
+        </div>
+        <div class="sc-row">
+          <div class="sc-top"><span style="color:var(--tc)">Técnico</span><span class="tabnum">${st.ed.tc.pct}%</span></div>
+          <div class="bar tc" style="height:6px"><i style="width:${st.ed.tc.pct}%"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-sec">Estudos & Edital</div>
+    ${NAV.slice(0,7).map(navb).join('')}
+    <div class="nav-sec">Foco & Controle</div>
+    ${NAV.slice(7).map(navb).join('')}
+    <div class="side-foot"><b>${esc(S.nome)}</b>Analista & Técnico · 2027</div>
+  `;
+}
+
+function topbar(){
+  const t=NAV.find(x=>x[0]===V)[1];
+  const liveBadge=C.run?`<button class="live-pill" onclick="go('cro')" title="Cronômetro rodando — clique para abrir"><span class="dot"></span><span id="top-live">${fmtT(el())}</span></button>`:'';
+  return `<div class="crumb-wrap">
+    <button class="menu-btn" onclick="toggleMenu(true)" aria-label="Abrir barra lateral">${ICO.menu}<span>Menu</span></button>
+    <div class="crumb">Multiconcursos 2027 / <b>${t}</b></div>
+  </div>
+  <div class="acts">
+    ${liveBadge}
+    <button class="s theme-btn" onclick="toggleTheme()" title="Alternar entre Rosa Pastel e Modo Escuro (Preto & Cinza Pastel)">${THEME==='dark'?ICO_SUN+'<span>Modo claro</span>':ICO_MOON+'<span>Modo escuro</span>'}</button>
+    <input type="date" value="${S.sel}" onchange="go2(this.value)">
+    <button class="s" onclick="go2(hoje())">Hoje</button>
+    <button class="p" onclick="go('cro')">Cronômetro</button>
+  </div>`;
+}
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape')toggleMenu(false)});
+function render(){
+  try{
+    const ae=document.activeElement;
+    const focusId=ae&&ae.id?ae.id:'';
+    const selStart=ae&&typeof ae.selectionStart==='number'?ae.selectionStart:null;
+    const selEnd=ae&&typeof ae.selectionEnd==='number'?ae.selectionEnd:null;
+    renderSide();
+    $('#top').innerHTML=topbar();
+    $('#app').innerHTML=VIEW[V]();
+    $('#right').innerHTML=rightPanel();
+    if(focusId){
+      const nextEl=document.getElementById(focusId);
+      if(nextEl){
+        nextEl.focus();
+        if(selStart!==null&&typeof nextEl.setSelectionRange==='function'){
+          try{nextEl.setSelectionRange(selStart,selEnd)}catch(e){}
+        }
+      }
+    }
+  }catch(err){
+    const app=$('#app');
+    if(app)app.innerHTML=`<div class="card" style="margin:20px;border-color:var(--bad-ink)"><h3>Ops! Erro ao carregar painel</h3><p class="lbl">${esc(err&&err.message?err.message:String(err))}</p></div>`;
+  }
+}
+render();
+</script>
+</body>
+</html>
